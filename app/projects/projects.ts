@@ -6,7 +6,7 @@ export type Project = {
     years?: string;
     story: string[];
     links: [label: string, href: string][];
-    gallery?: [filename: string, width: number, height: number][];
+    gallery?: [filename: string, width: number, height: number, alt?: string][];
 };
 
 export const projects: Project[] = [
@@ -55,6 +55,12 @@ export const projects: Project[] = [
             ['Driver app for iOS', 'https://apps.apple.com/us/app/carrier-nest/id6471352606'],
             ['Driver app for Android', 'https://play.google.com/store/apps/details?id=com.carriernest.driverapp'],
         ],
+        gallery: [
+            ['carriernest-1.png', 856, 856, 'PDF rate confirmation upload for a new load'],
+            ['carriernest-2.png', 819, 819, 'Customer, rate and pickup details extracted from a rate confirmation'],
+            ['carriernest-3.webp', 459, 998, 'Upcoming load assignment in the driver app'],
+            ['carriernest-4.webp', 459, 998, 'Route stops and proof of delivery upload on iOS'],
+        ],
     },
     {
         slug: 'joinvb',
@@ -68,6 +74,12 @@ export const projects: Project[] = [
             'Players open a link on their phones, choose a team and follow the rotation without installing an app or creating an account. The first player to join puts the team in line. If a court opens before the team has four players, the next ready team takes the court. The first team keeps its spot in line.',
             'Organizers can manage up to 20 teams across six courts. I used Firebase to keep the board in sync and prevent two players from claiming the same spot, even when they tap it at the same time.',
         ],
+        gallery: [
+            ['joinvb-1.png', 780, 1688, 'Mobile view of two active courts and the next team in line'],
+            ['joinvb-2.png', 780, 1688, 'Waiting teams with open spots for players'],
+            ['joinvb-3.png', 1440, 960, 'Organizer board for a two-court open play session'],
+            ['joinvb-4.png', 1360, 910, 'End-of-game controls for rotating teams on court one'],
+        ],
     },
     {
         slug: 'tradereps',
@@ -80,6 +92,11 @@ export const projects: Project[] = [
             'I built TradeReps to practice trading gold without risking money or waiting for a particular market setup to happen again. It turns historical price data into exercises by hiding what happened next.',
             'I can choose to buy, sell or sit out, then play the session forward one step at a time. I can also return to the same starting point and try a different plan. The app saves both attempts and tracks first attempts separately so practice runs don’t inflate my progress.',
             'I wanted feedback on my reasoning even when a trade happened to work out. The AI coach sees only the chart data available when I made the decision. It reviews my entry, stop and targets, and the app checks its feedback against that data.',
+        ],
+        gallery: [
+            ['tradereps-1.png', 1440, 930, 'Practice plan with entry, stop and two targets marked on the chart'],
+            ['tradereps-2.png', 1440, 930, 'Candle replay with the practice orders in place'],
+            ['tradereps-3.png', 1440, 930, 'Coaching feedback on the entry, stop and targets'],
         ],
     },
     {
@@ -97,6 +114,17 @@ export const projects: Project[] = [
             'I built these tools to test and run four gold futures strategies without having to watch every chart and place each order by hand. They connect TradingView market data to a strategy engine that evaluates signals and manages trades.',
             'I can replay historical sessions to see when a strategy would have acted, then run it against incoming market data in simulation. For broker execution, the engine checks account limits before placing orders and manages exits according to the strategy’s rules.',
             'One challenge was handling a restart while orders were still open. I built a persistent order history so the engine can check its records against the broker, resume managing existing orders and avoid acting on the same signal twice.',
+        ],
+        gallery: [
+            [
+                'tradingview-tools-1.png',
+                2087,
+                874,
+                'Historical gold replay with supply and demand zones on two timeframes',
+            ],
+            ['tradingview-tools-2.png', 2087, 922, 'Demand zone tooltip showing the factors behind a bounce estimate'],
+            ['tradingview-tools-3.png', 2087, 962, 'Simulated entry and exit signals on the one-minute chart'],
+            ['tradingview-tools-4.png', 2121, 962, 'Trend changes and trade levels on linked gold charts'],
         ],
     },
     {

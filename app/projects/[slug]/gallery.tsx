@@ -13,7 +13,7 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
     const dialog = useRef<HTMLDialogElement>(null);
     const swipe = useRef<{ x: number; y: number } | null>(null);
     const [index, setIndex] = useState(0);
-    const [file, width, height] = images[index];
+    const [file, width, height, alt] = images[index];
     const count = images.length;
     const move = (delta: number) => setIndex((current) => (current + delta + count) % count);
 
@@ -25,11 +25,11 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
     return (
         <div id="gallery" className={styles.gallery}>
             <div className={styles.previews}>
-                {images.slice(0, 4).map(([filename, w, h], i) => (
+                {images.slice(0, 4).map(([filename, w, h, description], i) => (
                     <a
                         key={filename}
                         href={imageUrl(filename)}
-                        aria-label={`View ${name} image ${i + 1} of ${count}`}
+                        aria-label={description ? `View ${description}` : `View ${name} image ${i + 1} of ${count}`}
                         aria-haspopup="dialog"
                         onClick={(event) => {
                             if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -90,7 +90,7 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
                 >
                     <Image
                         key={file}
-                        alt={`${name} image ${index + 1}`}
+                        alt={alt ?? `${name} image ${index + 1}`}
                         width={width}
                         height={height}
                         src={imageUrl(file)}
