@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 320">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#39215e"/><stop offset="1" stop-color="#944080"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h688v320H0z"/>
+  <circle cx="344" cy="165" r="235" fill="#ffffff0c"/>
+  <circle cx="344" cy="165" r="163" fill="#ffffff0f"/>
+  <path d="M132 80H244L344 160 444 80H556M132 240H244L344 160 444 240H556" fill="none" stroke="#d79ad9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(134 80)">
+  <rect x="-42" y="-42" width="84" height="84" rx="19" fill="#ff9961"/>
+  <path d="M-23-14H23V16H-23ZM-23-14L0 3 23-14" fill="none" stroke="#fff9ee" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(554 80)">
+  <rect x="-42" y="-42" width="84" height="84" rx="19" fill="#f96794"/>
+  <path d="M-23-18H23V12H0L-14 25V12H-23Z" fill="#fff9ee"/>
+  </g>
+  <g transform="translate(134 240)">
+  <rect x="-42" y="-42" width="84" height="84" rx="19" fill="#5bd8dc"/>
+  <path d="M-11-13L-24 0-11 13M11-13L24 0 11 13M5-18L-5 18" fill="none" stroke="#152b48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(554 240)">
+  <rect x="-42" y="-42" width="84" height="84" rx="19" fill="#ffbf4b"/>
+  <path d="M-18 13V-2M0 13V-19M18 13V-10" fill="none" stroke="#152b48" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(344 217)">
+  <path d="M-103 0L0-53 103 0V14L0 66-103 14Z" fill="#622359"/>
+  <path d="M-103 0L0-53 103 0 0 53Z" fill="#fa6586"/>
+  </g>
+  <g transform="translate(344 171)">
+  <path d="M-103 0L0-53 103 0V14L0 66-103 14Z" fill="#622359"/>
+  <path d="M-103 0L0-53 103 0 0 53Z" fill="#ff9961"/>
+  </g>
+  <g transform="translate(344 125)">
+  <path d="M-103 0L0-53 103 0V14L0 66-103 14Z" fill="#622359"/>
+  <path d="M-103 0L0-53 103 0 0 53Z" fill="#ffce78"/>
+  </g>
+  <path d="M308 125L344 106 380 125 344 144Z" fill="#fff9ee"/>
+</svg>

@@ -44,7 +44,7 @@ export default function AboutMeHome() {
                     <li>
                         First place winner of{' '}
                         <a
-                            href="https://www.smartfile.com/blog/2013-smartfile-platform-bake-off-the-party-recap/"
+                            href="https://news.cision.com/smartfile/r/smartfile-announces-winners-of-2013-smartfile-platform-bake-off%2Cc9408228"
                             target="_blank"
                         >
                             2013 SmartFile Platform Bake-Off

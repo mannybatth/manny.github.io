@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 320">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ef643b"/><stop offset="1" stop-color="#ffbd62"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h688v320H0z"/>
+  <circle cx="508" cy="82" r="56" fill="#ffe39c"/>
+  <path d="M0 178Q140 69 312 192T688 137V320H0Z" fill="#db5230"/>
+  <path d="M0 250L130 185 348 249 544 175 688 241V320H0Z" fill="#a33535"/>
+  <g transform="translate(347 157)">
+  <rect x="-75" y="-6" width="150" height="94" rx="1" fill="#fff9ee"/>
+  <path d="M-97-2L0-76 97-2Z" fill="#2a4256"/>
+  <rect x="-17" y="27" width="34" height="61" rx="1" fill="#152b48"/>
+  <rect x="-60" y="21" width="28" height="30" rx="2" fill="#ffbf4b"/>
+  <rect x="32" y="21" width="28" height="30" rx="2" fill="#ffbf4b"/>
+  </g>
+  <g transform="translate(242 86)">
+  <path d="M0 36V0h36M166 0h36v36M202 106v36h-36M36 142H0v-36" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M0 72L96 117H204L231 148H174L152 209 100 208 91 145 0 111ZM688 72L592 117H484L456 148H514L536 209H588L597 145 688 111Z" fill="#20263d"/>
+  <rect x="478" y="113" width="103" height="46" rx="10" fill="#122138"/>
+  <circle cx="547" cy="136" r="15" fill="#526579"/>
+  <circle cx="547" cy="136" r="9" fill="#6ce0eb"/>
+  <circle cx="504" cy="136" r="4" fill="#ff7960"/>
+</svg>

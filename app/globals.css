@@ -67,3 +67,8 @@ nav ul li .active .line {
         margin-left: -1px;
     }
 }
+
+/* Give the project grid room for three columns while keeping articles readable. */
+main:has(#project-grid) {
+    max-width: 66rem;
+}
