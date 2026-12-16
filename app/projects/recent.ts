@@ -13,13 +13,14 @@ export const recentProjects = [
         website: 'https://carriernest.com/',
     },
     {
-        slug: 'sideout',
-        name: 'Sideout',
+        slug: 'joinvb',
+        name: 'JoinVB.com',
+        website: 'https://joinvb.com/',
         description: 'Team signups and live court rotations for pickup volleyball.',
         role: 'Developer · React, TypeScript and Firebase',
         years: '2026',
         story: [
-            'Our volleyball group uses Sideout every week at open play. I built it so that when a game ends, everyone can see who’s up next and whether that team has enough players.',
+            'Our volleyball group uses JoinVB.com every week at open play. I built it so that when a game ends, everyone can see who’s up next and whether that team has enough players.',
             'Players open a link on their phones, choose a team and follow the rotation without installing an app or creating an account. The first player to join puts the team in line. If a court opens before the team has four players, the next ready team takes the court. The first team keeps its spot in line.',
             'Organizers can manage up to 20 teams across six courts. I used Firebase to keep the board in sync and prevent two players from claiming the same spot, even when they tap it at the same time.',
         ],
