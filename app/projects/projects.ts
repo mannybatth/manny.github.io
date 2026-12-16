@@ -15,7 +15,7 @@ export const projects: Project[] = [
         name: 'LanSchool',
         description: 'Classroom tools for teachers to monitor screens and manage student devices.',
         story: [
-            'I led the team building the teacher portal for LanSchool Air, Lenovo’s cloud-based classroom management software. We built the web interface in Angular so teachers could see student screens and manage devices from one place.',
+            'I led the team that built the teacher portal for LanSchool Air, Lenovo’s cloud-based classroom management software. I develop Angular features that let K–12 teachers monitor student screens and manage devices from a single dashboard.',
             'I co-developed On-Task Monitoring, which uses sentence similarity to compare student activity with the teacher’s class objective. We also used a language model to help teachers refine that objective before class.',
             'I managed integrations with Google Classroom, Clever, ClassLink and Azure Active Directory.',
         ],
@@ -43,10 +43,10 @@ export const projects: Project[] = [
         slug: 'carriernest',
         name: 'CarrierNest',
         description: 'Dispatch, driver apps and billing for small trucking fleets.',
-        role: 'Lead engineer · Two-person side project',
+        role: 'Lead engineer · Side project',
         years: '2025–2026',
         story: [
-            'I led engineering on a two-person team that built CarrierNest from the ground up. Our goal was to let independent truckers and small fleets enter shipment details once and use them from dispatch through payment.',
+            'As lead engineer, I built CarrierNest from the ground up so independent truckers and small fleets could enter shipment details once and use them from dispatch through payment.',
             'I built a tool that reads a broker’s PDF rate confirmation and creates a draft load. A dispatcher can check the stops, dates and rate, then assign the load to a driver. The driver can see the assignment, update its status and upload proof of delivery from the iOS or Android app.',
             'I integrated GPS tracking and TruckX electronic logging devices. I also tied invoices, payments and driver settlements to the original load, so the office could see what had been delivered, billed and paid.',
         ],
