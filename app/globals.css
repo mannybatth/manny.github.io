@@ -68,7 +68,7 @@ nav ul li .active .line {
     }
 }
 
-/* Give the project grid room for three columns while keeping articles readable. */
-main:has(#project-grid) {
+/* Align the Work grid and detail pages. */
+main:has(#project-grid, #project-detail) {
     max-width: 66rem;
 }

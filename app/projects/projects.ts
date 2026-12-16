@@ -1,4 +1,4 @@
-type Project = {
+export type Project = {
     slug: string;
     name: string;
     description: string;
@@ -7,7 +7,6 @@ type Project = {
     story: string[];
     links: [label: string, href: string][];
     gallery?: [filename: string, width: number, height: number][];
-    columns?: 1 | 2;
 };
 
 export const projects: Project[] = [
@@ -21,12 +20,12 @@ export const projects: Project[] = [
             'I managed integrations with Google Classroom, Clever, ClassLink and Azure Active Directory.',
         ],
         links: [
-            ['LanSchool Air', 'https://lanschool.com/solutions/lanschool-air'],
+            ['Visit LanSchool Air', 'https://lanschool.com/solutions/lanschool-air'],
             [
                 'On-Task Monitoring guide',
                 'https://helpdesk.lanschoolair.com/portal/en/kb/articles/using-on-task-monitoring',
             ],
-            ['LanSchool', 'https://lanschool.com/'],
+            ['LanSchool website', 'https://lanschool.com/'],
         ],
         gallery: [
             ['lanschool-1.jpg', 2732, 1536],
@@ -38,7 +37,6 @@ export const projects: Project[] = [
             ['lanschool-7.jpg', 2732, 1536],
             ['lanschool-8.jpg', 2732, 1826],
         ],
-        columns: 1,
         role: 'Full Stack Software Engineer · Lenovo Software',
     },
     {
@@ -53,7 +51,7 @@ export const projects: Project[] = [
             'I integrated GPS tracking and TruckX electronic logging devices. I also tied invoices, payments and driver settlements to the original load, so the office could see what had been delivered, billed and paid.',
         ],
         links: [
-            ['CarrierNest', 'https://carriernest.com/'],
+            ['Visit CarrierNest', 'https://carriernest.com/'],
             ['Driver app for iOS', 'https://apps.apple.com/us/app/carrier-nest/id6471352606'],
             ['Driver app for Android', 'https://play.google.com/store/apps/details?id=com.carriernest.driverapp'],
         ],
@@ -128,7 +126,6 @@ export const projects: Project[] = [
             ['airstack-10.png', 966, 723],
             ['airstack-11.png', 1198, 962],
         ],
-        columns: 1,
     },
     {
         slug: 'yikes-guest',
@@ -154,7 +151,6 @@ export const projects: Project[] = [
             ['yikes-guest-app-6.jpg', 480, 852],
             ['yikes-guest-app-7.jpg', 480, 852],
         ],
-        columns: 2,
     },
     {
         slug: 'yikes-staff',
@@ -180,7 +176,6 @@ export const projects: Project[] = [
             ['yikes-staff-app-10.jpg', 480, 854],
             ['yikes-staff-app-11.jpg', 480, 854],
         ],
-        columns: 2,
     },
     {
         slug: 'coursenetworking',
@@ -190,7 +185,7 @@ export const projects: Project[] = [
             'I built the native iOS app for CourseNetworking, a social learning platform for students and instructors. I also worked with the team on the first Android release.',
         ],
         links: [
-            ['CourseNetworking', 'https://www.thecn.com'],
+            ['Visit CourseNetworking', 'https://www.thecn.com'],
             ['iOS source', 'https://github.com/mannybatth/CNiPhoneApp'],
             ['Android source', 'https://github.com/mannybatth/CNAndroidApp'],
             [
@@ -210,7 +205,6 @@ export const projects: Project[] = [
             ['cn-5.jpg', 480, 852],
             ['cn-6.jpg', 480, 852],
         ],
-        columns: 2,
     },
     {
         slug: 'snapfix',
@@ -239,7 +233,6 @@ export const projects: Project[] = [
             ['snapfix-16.jpg', 804, 480],
             ['snapfix-17.jpg', 804, 480],
         ],
-        columns: 2,
     },
     {
         slug: 'burn-journey',
@@ -266,7 +259,6 @@ export const projects: Project[] = [
             ['burn-journey-9.jpg', 1024, 768],
             ['burn-journey-10.jpg', 1024, 768],
         ],
-        columns: 1,
     },
     {
         slug: 'panda-toss',
@@ -282,7 +274,6 @@ export const projects: Project[] = [
             ['panda-toss-3.jpg', 854, 480],
             ['panda-toss-4.jpg', 854, 480],
         ],
-        columns: 1,
     },
     {
         slug: 'indy-food-trucks',
@@ -305,7 +296,6 @@ export const projects: Project[] = [
             ['indy-food-truck-4.jpg', 480, 854],
             ['indy-food-truck-5.jpg', 480, 854],
         ],
-        columns: 2,
     },
     {
         slug: 'smartclip',
@@ -324,7 +314,6 @@ export const projects: Project[] = [
             ['smartclip-1.png', 1116, 558],
             ['smartclip-2.png', 1004, 502],
         ],
-        columns: 1,
     },
     {
         slug: 'autopi',
@@ -335,6 +324,5 @@ export const projects: Project[] = [
         ],
         links: [['Android source', 'https://github.com/mannybatth/AutoPiAndroid']],
         gallery: [['auto-pi-1.png', 320, 97]],
-        columns: 1,
     },
 ];

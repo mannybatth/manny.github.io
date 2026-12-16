@@ -3,6 +3,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { REPO_PREFIX } from '../../constants';
 import { projects } from '../projects';
+import { Icon, ResourceIcon } from './icons';
+import Gallery from './gallery';
+import styles from './project.module.css';
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -20,86 +23,82 @@ export function generateMetadata({ params }: ProjectPageProps) {
     return { title: project.name + ' · Manny Singh', description: project.description };
 }
 
+function ProjectNavigation({ index }: { index: number }) {
+    const count = projects.length;
+    const previous = projects[(index + count - 1) % count];
+    const next = projects[(index + 1) % count];
+    return (
+        <nav aria-label="Project navigation" className={styles.navigation}>
+            <Link href="/projects" className={styles.all}>
+                <Icon name="grid" />
+                All projects
+            </Link>
+            <div className={styles.stepper}>
+                <Link
+                    href={`/projects/${previous.slug}`}
+                    title={previous.name}
+                    aria-label={`Previous project, ${previous.name}`}
+                >
+                    <Icon name="previous" />
+                </Link>
+                <span aria-label={`Project ${index + 1} of ${count}`}>
+                    {String(index + 1).padStart(2, '0')} <span>/</span> {count}
+                </span>
+                <Link href={`/projects/${next.slug}`} title={next.name} aria-label={`Next project, ${next.name}`}>
+                    <Icon name="next" />
+                </Link>
+            </div>
+        </nav>
+    );
+}
+
 export default function ProjectPage({ params }: ProjectPageProps) {
     const project = getProject(params.slug);
-    const byline = [project.role, project.years].filter(Boolean).join(' · ');
+    const byline = [project.role, project.years].filter(Boolean).join(' · ').replaceAll(' · ', '\u00a0·\u00a0');
     return (
-        <article className="px-4 pb-12">
-            <header className="space-y-2">
-                <h1 className="font-semibold tracking-tight">{project.name}</h1>
-                <p className="text-lg">{project.description}</p>
-                {byline && <p className="text-sm text-neutral-600 dark:text-neutral-400">{byline}</p>}
-            </header>
-            <ul aria-label="Project links" className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
-                {project.links.map(([label, href]) => (
-                    <li key={href}>
-                        {href.startsWith('/') ? (
-                            <Link className="dark:text-blue-400" href={href}>
-                                {label} <span aria-hidden="true">→</span>
-                            </Link>
-                        ) : (
-                            <a className="dark:text-blue-400" href={href} target="_blank" rel="noreferrer">
-                                {label} <span aria-hidden="true">↗</span>
-                            </a>
-                        )}
-                    </li>
-                ))}
-                {project.gallery && project.gallery.length > 1 && (
-                    <li>
-                        <a href="#gallery" className="dark:text-blue-400">
-                            View gallery <span aria-hidden="true">↓</span>
-                        </a>
-                    </li>
-                )}
-            </ul>
-            <Image
-                src={`${REPO_PREFIX}/images/projects/${project.slug}.svg`}
-                alt=""
-                width={688}
-                height={320}
-                className="my-6 w-full rounded-lg"
-                priority
-            />
-            <div className="space-y-4 leading-relaxed">
-                {project.story.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
-                ))}
-            </div>
-            {project.gallery && (
-                <div
-                    id="gallery"
-                    className={`mt-8 scroll-mt-5 grid items-start gap-5 ${
-                        project.columns === 2 ? 'sm:grid-cols-2' : ''
-                    }`}
-                >
-                    {project.gallery.map(([file, width, height], index) => {
-                        const src = `${REPO_PREFIX}/images/projects/${file}`;
-                        return (
-                            <a
-                                key={file}
-                                href={src}
-                                target="_blank"
-                                rel="noreferrer"
-                                className={`rounded-lg outline-offset-4 ${
-                                    project.slug === 'autopi' ? 'bg-[#17334d] p-8' : ''
-                                }`}
-                            >
-                                <Image
-                                    src={src}
-                                    width={width}
-                                    height={height}
-                                    alt={`Open ${project.name} image ${index + 1} at full size`}
-                                    className="mx-auto h-auto rounded-lg"
-                                />
-                            </a>
-                        );
-                    })}
+        <article id="project-detail" className={styles.project}>
+            <ProjectNavigation index={projects.indexOf(project)} />
+            <div className={styles.columns}>
+                <header className={styles.summary}>
+                    <h1>{project.name}</h1>
+                    <p className={styles.description}>{project.description}</p>
+                    {byline && <p className={styles.byline}>{byline}</p>}
+                    <ul aria-label="Project links" className={styles.resources}>
+                        {project.links.map(([label, href]) => (
+                            <li key={href}>
+                                {href.startsWith('/') ? (
+                                    <Link href={href}>
+                                        <ResourceIcon href={href} />
+                                        <span>{label}</span>
+                                        <Icon name="next" size={16} />
+                                    </Link>
+                                ) : (
+                                    <a href={href} target="_blank" rel="noreferrer">
+                                        <ResourceIcon href={href} />
+                                        <span>{label}</span>
+                                        <Icon name="external" size={16} />
+                                    </a>
+                                )}
+                            </li>
+                        ))}
+                    </ul>
+                </header>
+                <div className={styles.content}>
+                    <Image
+                        src={`${REPO_PREFIX}/images/projects/${project.slug}.svg`}
+                        alt=""
+                        width={688}
+                        height={320}
+                        className={styles.cover}
+                        priority
+                    />
+                    {project.gallery && <Gallery key={project.slug} name={project.name} images={project.gallery} />}
+                    <div className={styles.story}>
+                        {project.story.map((paragraph) => (
+                            <p key={paragraph}>{paragraph}</p>
+                        ))}
+                    </div>
                 </div>
-            )}
-            <div className="mt-7 border-t border-neutral-300 pt-5 dark:border-neutral-700">
-                <Link className="dark:text-blue-400" href="/projects">
-                    ← All projects
-                </Link>
             </div>
         </article>
     );
