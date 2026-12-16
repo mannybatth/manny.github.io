@@ -1,200 +1,61 @@
 import Image from 'next/image';
-import { REPO_PREFIX } from '../constants';
 import Link from 'next/link';
+import { REPO_PREFIX } from '../constants';
+import { recentProjects } from './recent';
+
+export const metadata = { title: 'Projects · Manny Singh' };
+
+const earlierProjects = [
+    ['lanschool', 'LanSchool', 'Classroom Management Solution', 'lanschool-thumb.jpg'],
+    ['airstack', 'Airstack', 'Tech Stack Management', 'airstack-thumb.jpg'],
+    ['yikes-guest', 'yikes Guest App', 'Mobile Key Access Solution', 'yikes-guest-app-thumb.png'],
+    ['yikes-staff', 'yikes Staff App', 'Management App for yikes', 'yikes-staff-app-thumb.png'],
+    ['coursenetworking', 'CourseNetworking iOS', 'LMS + MOOC Social Platform', 'cn-thumb.png'],
+    ['snapfix', 'Google Glass SnapFix', 'App for Google Glass', 'snapfix-thumb.png'],
+    ['burn-journey', 'Burn Journey', 'Educational App for Kids', 'burn-journey-thumb.png'],
+    ['panda-toss', 'PandaToss', 'iOS Game', 'panda-toss-thumb.png'],
+    ['indy-food-trucks', 'IndyFoodTrucks', 'iOS App', 'indy-food-truck-thumb.png'],
+    ['smartclip', 'SmartClip', 'Chrome Extension', 'smartclip-thumb.jpg'],
+    ['autopi', 'AutoPi', 'Home Automation System', 'auto-pi-1.png'],
+];
 
 export default function Projects() {
     return (
-        <div className="block pb-12 px-4">
-            <div className="flex justify-center flex-wrap gap-y-9 gap-x-2">
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/lanschool">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/lanschool-thumb.jpg`}
-                                width={200}
-                                height={200}
-                                alt="LanSchool"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">LanSchool</div>
-                        <div className="text-sm">
-                            Classroom Management <br />
-                            Solution
-                        </div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/airstack">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/airstack-thumb.jpg`}
-                                width={200}
-                                height={200}
-                                alt="Airstack"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">Airstack</div>
-                        <div className="text-sm">Tech Stack Management</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/yikes-guest">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/yikes-guest-app-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="yikes Guest App"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">yikes Guest App</div>
-                        <div className="text-sm">Mobile Key Access Solution</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/yikes-staff">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/yikes-staff-app-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="yikes Staff App"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">yikes Staff App</div>
-                        <div className="text-sm">Management App for yikes</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/coursenetworking">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/cn-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="CourseNetworking iOS"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">CourseNetworking iOS</div>
-                        <div className="text-sm">LMS + MOOC Social Platform</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/snapfix">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/snapfix-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="Google Glass SnapFix"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">Google Glass SnapFix</div>
-                        <div className="text-sm">App for Google Glass</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/burn-journey">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/burn-journey-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="Burn Journey"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">Burn Journey</div>
-                        <div className="text-sm">Educational App for Kids</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/panda-toss">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/panda-toss-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="PandaToss"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">PandaToss</div>
-                        <div className="text-sm">iOS Game</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/indy-food-trucks">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/indy-food-truck-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="IndyFoodTrucks"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">IndyFoodTrucks</div>
-                        <div className="text-sm">iOS App</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/smartclip">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/smartclip-thumb.jpg`}
-                                width={200}
-                                height={200}
-                                alt="SmartClip"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">SmartClip</div>
-                        <div className="text-sm">Chrome Extension</div>
-                    </div>
-                </div>
-
-                <div className="space-y-1 flex flex-col">
-                    <div>
-                        <Link href="projects/autopi">
-                            <Image
-                                src={`${REPO_PREFIX}/images/projects/project-default-thumb.png`}
-                                width={200}
-                                height={200}
-                                alt="AutoPi"
-                            />
-                        </Link>
-                    </div>
-                    <div>
-                        <div className="text-lg">AutoPi</div>
-                        <div className="text-sm">Home Automation System</div>
-                    </div>
-                </div>
+        <div className="px-4 pb-12">
+            <h1 className="mb-6 font-semibold tracking-tight">Recent projects</h1>
+            <div className="grid gap-x-5 gap-y-8 sm:grid-cols-2">
+                {recentProjects.map(({ slug, name, description }, index) => (
+                    <Link key={slug} href={`/projects/${slug}`} className="group text-inherit hover:no-underline">
+                        <Image
+                            src={`${REPO_PREFIX}/images/projects/${slug}.svg`}
+                            width={688}
+                            height={320}
+                            className="w-full rounded-lg"
+                            alt=""
+                            priority={index < 2}
+                        />
+                        <h2 className="mt-3 text-xl font-semibold tracking-tight group-hover:underline">{name}</h2>
+                        <p className="mt-1 text-sm leading-5 text-neutral-600 dark:text-neutral-300">{description}</p>
+                    </Link>
+                ))}
+            </div>
+            <h2 className="mt-12 mb-6 font-semibold tracking-tight">Earlier projects</h2>
+            <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 sm:gap-x-6">
+                {earlierProjects.map(([slug, name, description, image]) => (
+                    <Link key={slug} href={`/projects/${slug}`} className="group text-inherit hover:no-underline">
+                        <Image
+                            src={`${REPO_PREFIX}/images/projects/${image}`}
+                            width={200}
+                            height={200}
+                            className={`aspect-square w-full rounded-lg object-contain ${
+                                slug === 'autopi' ? 'bg-[#17334d] p-5' : ''
+                            }`}
+                            alt=""
+                        />
+                        <h3 className="mt-2 break-words font-medium group-hover:underline">{name}</h3>
+                        <p className="text-sm text-neutral-600 dark:text-neutral-300">{description}</p>
+                    </Link>
+                ))}
             </div>
         </div>
     );

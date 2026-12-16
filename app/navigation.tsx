@@ -10,7 +10,7 @@ export default function Navigation() {
 
     return (
         <nav className="absolute top-0 w-full pt-5 h-21 text-xs sm:text-base">
-            <ul className="flex flex-row items-center justify-center p-0 list-none space-x-7 uppercase tracking-widest">
+            <ul className="flex flex-row items-center justify-center p-0 list-none space-x-4 min-[360px]:space-x-7 whitespace-nowrap uppercase tracking-widest">
                 <li>
                     <a
                         className={`inline-block leading-[50px] hover:no-underline ${isActive('/') ? 'active' : ''}`}

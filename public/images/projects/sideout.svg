@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 320" fill="none">
+  <defs>
+    <pattern id="net" width="26" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0h26" stroke="#144c3c" stroke-width="4"/>
+    </pattern>
+    <clipPath id="ball"><circle r="74"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#68d5b2"/><stop offset="1" stop-color="#c7f3c3"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h688v320H0z"/>
+  <path fill="#d7f6bb" d="M0 86q100 10 169-15t146-12Q157 58 82 132H0z" opacity=".6"/>
+  <path fill="#4eb48d" d="M0 173Q93 92 201 162T461 139Q591 69 688 96v149H0z"/>
+  <path fill="#207960" d="M0 115q65 18 128 59 110-59 260 15 187-65 300-56v117H0z"/>
+  <path fill="#16483d" d="M0 167q67-6 141 38 92-58 204 1 82-29 190-24 100-30 153-22v160H0z"/>
+  <path fill="#309378" d="M0 215h688v105H0z"/>
+  <path fill="#eca565" d="M173 223h342l169 97H4z"/>
+  <path d="M4 320l169-97h342l169 97M62 287h563M122 253h444" stroke="#fff3c4" stroke-width="5"/>
+  <path fill="#144c3c" opacity=".26" d="M84 267l51-1 335 54H330zm516 0h12l76 13v4z"/>
+  <path fill="url(#net)" d="M90 106h510v92H90z"/>
+  <path d="M90 106h510" stroke="#fff9d8" stroke-width="11"/>
+  <path d="M90 197h510" stroke="#e2eaba" stroke-width="4"/>
+  <path stroke="#133d34" stroke-width="13" stroke-linecap="round" d="M89 264V87m511 177V87"/>
+  <path stroke="#eaf5c1" stroke-width="5" d="M123 81q93-57 203-29" stroke-linecap="round" stroke-dasharray="3 14"/>
+  <g transform="translate(387 105) rotate(19)">
+    <circle r="77" fill="#113c34"/>
+    <g clip-path="url(#ball)">
+      <circle r="74" fill="#fff9ce"/>
+      <g id="panel" stroke="#173e31" stroke-width="3.5">
+        <path d="M0 0Q-6-45 24-75M-6-40Q-41-33-68-5" />
+        <path d="M0 0Q34 23 68 3L80-53Q39-18 3-32Z" fill="#ffcb36"/>
+        <path d="M0 0Q-1-53 30-83" />
+      </g>
+      <use href="#panel" transform="rotate(120)"/><use href="#panel" transform="rotate(240)"/>
+    </g>
+  </g>
+</svg>

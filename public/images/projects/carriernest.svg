@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 320" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff966b"/><stop offset="1" stop-color="#ffe8a6"/></linearGradient>
+    <g id="wheel">
+      <circle r="23" fill="#251f3c"/><circle r="13" fill="#e9c5a6"/><circle r="8" fill="#815767"/><circle r="4" fill="#ffe5bc"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h688v320H0z"/>
+  <circle cx="503" cy="118" r="91" fill="#fff1b8"/>
+  <path fill="#ffdfa2" d="M0 54h128l11 7h81l18 7H0zm688 31H538l-29 8h179zM250 31h91l44 6H227z"/>
+  <path fill="#ec785b" d="M0 165l94-50 124 47 153-17 83 10 152-52 82 25v115H0z"/>
+  <path fill="#be5151" d="M0 75l48 4 13 57 29 21 100 32 373 2 87-52 38-5v108H0z"/>
+  <path fill="#843c50" d="M0 164l122 41 313-10 152-19 34-21 8-38 30-3 7 36 22 7v81H0z"/>
+  <path fill="#43263e" d="M0 202l180 11 291-11 217-15v70H0z"/>
+  <path fill="#231f37" d="M0 246h688v74H0z"/>
+  <path stroke="#ffad75" stroke-width="4" d="M0 247h688"/>
+  <path stroke="#b96956" stroke-width="5" stroke-dasharray="118 64" d="M-95 280h820"/>
+  <path stroke="#ffcf91" stroke-width="3" d="M53 203h89m-61-13h83m-56-14h44"/>
+  <path fill="#392136" d="M154 195h410v28H154z"/>
+  <rect x="138" y="89" width="300" height="119" rx="5" fill="#fff3d4"/>
+  <path fill="#f1c6a7" d="M138 174l300-46v80H138z"/>
+  <path fill="#ab3940" d="M138 180l300-35v49H138z"/>
+  <path fill="#ea4e36" d="M138 166l300-37v14l-300 36z"/>
+  <path stroke="#623448" stroke-width="5" d="M147 208h289m7-91v82"/>
+  <path fill="#e54133" d="M450 211V94q34 1 55 28h14q10 0 17 13l20 36 33 9q9 3 9 11v32h-22a29 29 0 0 0-58 0h-68z"/>
+  <path fill="#7d3041" d="M450 173h35v36h-35zm39 13h58l-31 28h-27z"/>
+  <path fill="#352741" d="M495 132h26l21 38h-47z"/>
+  <path fill="#99616a" d="M495 132h26l-26 22z"/>
+  <path stroke="#ffe2ab" stroke-width="5" d="M495 178h11m75 15h17"/>
+  <rect x="575" y="207" width="29" height="16" rx="3" fill="#e2b7a2"/>
+  <rect x="445" y="211" width="64" height="16" rx="3" fill="#bf8b85"/>
+  <use href="#wheel" x="172" y="224"/><use href="#wheel" x="222" y="224"/>
+  <use href="#wheel" x="365" y="224"/><use href="#wheel" x="415" y="224"/>
+  <use href="#wheel" x="547" y="224"/>
+</svg>

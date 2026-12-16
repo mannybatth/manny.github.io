@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 688 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".9"><stop stop-color="#17174e"/><stop offset="1" stop-color="#3546a5"/></linearGradient>
+    <linearGradient id="area" x2="0" y2="1"><stop stop-color="#abadff" stop-opacity=".54"/><stop offset="1" stop-color="#6171ff" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.4" fill="#8d99ec" opacity=".45"/>
+    </pattern>
+    <path id="series" d="M-8 206l39-31 32 11 22-28 21 5 27-35 31 29 18-12 32 64 28 9 26-37 32 9 38-63 17 20 31-19 35 26 21-37 24 6 34-54 25 36 20-18 36 45 28-14 14 24 35-17 37 38 26-9"/>
+    <g id="signal">
+      <circle r="28" fill="#ffdb63" opacity=".19"/><circle r="11" fill="#23225d" stroke="#ffdc62" stroke-width="5"/>
+    </g>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h688v320H0z"/>
+  <path fill="url(#grid)" d="M0 0h688v320H0z"/>
+  <path d="M0 70h688M0 218h688" stroke="#a4adf8" stroke-width="2" stroke-dasharray="6 8" opacity=".6"/>
+  <path fill="url(#area)" d="M-8 206l39-31 32 11 22-28 21 5 27-35 31 29 18-12 32 64 28 9 26-37 32 9 38-63 17 20 31-19 35 26 21-37 24 6 34-54 25 36 20-18 36 45 28-14 14 24 35-17 37 38 26-9V320H-8Z"/>
+  <use href="#series" stroke="#e2e5ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M242 218L500 69" stroke="#ffdc62" stroke-width="4" stroke-dasharray="8 8"/>
+  <use href="#signal" x="242" y="218"/><use href="#signal" x="500" y="69"/>
+  <path d="M242 281v-32m-14 14 14-14 14 14M500 17v22m-14-14 14 14 14-14" stroke="#ffdf76" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
