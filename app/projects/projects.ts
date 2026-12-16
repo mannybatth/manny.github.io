@@ -84,19 +84,22 @@ export const projects: Project[] = [
     {
         slug: 'tradereps',
         name: 'TradeReps',
-        links: [['Related project · TradingView Tools', '/projects/tradingview-tools']],
-        description: 'Historical market replay with an AI coach for trading practice.',
-        role: 'Developer · React, TypeScript and SQLite',
+        links: [
+            ['Try TradeReps', 'https://mannybatth.github.io/tradereps/'],
+            ['Related project · TradingView Tools', '/projects/tradingview-tools'],
+        ],
+        description: 'A trading simulator for practicing strategies on historical gold charts.',
+        role: 'Developer · React, TypeScript and IndexedDB',
         years: '2026',
         story: [
-            'I built TradeReps to practice trading gold without risking money or waiting for a particular market setup to happen again. It turns historical price data into exercises by hiding what happened next.',
-            'I can choose to buy, sell or sit out, then play the session forward one step at a time. I can also return to the same starting point and try a different plan. The app saves both attempts and tracks first attempts separately so practice runs don’t inflate my progress.',
-            'I wanted feedback on my reasoning even when a trade happened to work out. The AI coach sees only the chart data available when I made the decision. It reviews my entry, stop and targets, and the app checks its feedback against that data.',
+            'I built TradeReps to practice trading gold without risking money. The simulator hides what happened next so I can make a decision, replay the market one candle at a time and try a different plan on the same chart.',
+            'The public demo runs entirely in your browser. You can explore over 179,000 one-minute price bars across six timeframes, drag your stop and targets on the chart, and replay a trade. I used IndexedDB to save progress on your device and track first attempts separately from retries.',
+            'I also built an AI coach for the local version. It reviews each decision using only the chart data available at the time, so its feedback on the entry, stop and targets is independent of the outcome.',
         ],
         gallery: [
-            ['tradereps-1.png', 1440, 930, 'Practice plan with entry, stop and two targets marked on the chart'],
-            ['tradereps-2.png', 1440, 930, 'Candle replay with the practice orders in place'],
-            ['tradereps-3.png', 1440, 930, 'Coaching feedback on the entry, stop and targets'],
+            ['tradereps-1.png', 1440, 990, 'Practice plan with entry, stop and two targets marked on the chart'],
+            ['tradereps-2.png', 1440, 990, 'Candle replay with the practice orders in place'],
+            ['tradereps-3.png', 1440, 930, 'AI coaching on a practice trade in the local version'],
         ],
     },
     {
