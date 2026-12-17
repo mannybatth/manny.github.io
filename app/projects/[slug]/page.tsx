@@ -1,7 +1,5 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { REPO_PREFIX } from '../../constants';
 import { projects } from '../projects';
 import { Icon, ResourceIcon } from './icons';
 import Gallery from './gallery';
@@ -84,14 +82,6 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                     </ul>
                 </header>
                 <div className={styles.content}>
-                    <Image
-                        src={`${REPO_PREFIX}/images/projects/${project.slug}.svg`}
-                        alt=""
-                        width={688}
-                        height={320}
-                        className={styles.cover}
-                        priority
-                    />
                     {project.gallery && <Gallery key={project.slug} name={project.name} images={project.gallery} />}
                     <div className={styles.story}>
                         {project.story.map((paragraph) => (

@@ -22,25 +22,37 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
         dialog.current?.showModal();
     }
 
+    function preview(i: number) {
+        const [filename, w, h, description] = images[i];
+        const first = i === 0;
+        return (
+            <a
+                key={filename}
+                className={first ? styles.cover : undefined}
+                href={imageUrl(filename)}
+                aria-label={description ? `View ${description}` : `View ${name} image ${i + 1} of ${count}`}
+                aria-haspopup="dialog"
+                onClick={(event) => {
+                    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                    event.preventDefault();
+                    show(i);
+                }}
+            >
+                <Image
+                    src={imageUrl(filename)}
+                    width={w}
+                    height={h}
+                    alt={description ?? `${name} image ${i + 1}`}
+                    priority={first}
+                />
+            </a>
+        );
+    }
+
     return (
         <div id="gallery" className={styles.gallery}>
-            <div className={styles.previews}>
-                {images.slice(0, 4).map(([filename, w, h, description], i) => (
-                    <a
-                        key={filename}
-                        href={imageUrl(filename)}
-                        aria-label={description ? `View ${description}` : `View ${name} image ${i + 1} of ${count}`}
-                        aria-haspopup="dialog"
-                        onClick={(event) => {
-                            if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                            event.preventDefault();
-                            show(i);
-                        }}
-                    >
-                        <Image src={imageUrl(filename)} width={w} height={h} alt="" />
-                    </a>
-                ))}
-            </div>
+            {preview(0)}
+            {count > 1 && <div className={styles.previews}>{images.slice(1, 5).map((_, i) => preview(i + 1))}</div>}
             <button className={styles.open} aria-haspopup="dialog" onClick={() => show(0)}>
                 <Icon name="expand" size={16} />
                 {count === 1 ? 'View image' : `View gallery (${count})`}
