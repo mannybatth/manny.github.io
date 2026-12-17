@@ -132,12 +132,19 @@ export const projects: Project[] = [
         story: [
             'I built TradeReps to practice trading gold without risking money. I plan a trade before I know what happens next, then replay the same session to see how another strategy would have worked.',
             'The public simulator includes over 179,000 minutes of historical gold prices. It tracks progress from first attempts so a familiar chart doesn’t give me an advantage.',
-            'I also built an AI coach for the local version. It reviews the plan using only the information I had when I made the decision.',
+            'A winning trade can hide a bad decision. I built an AI coach for the local version of TradeReps to help me see what I did well and where I took risks. It reviews my entry, stop-loss, and profit targets against the chart as it looked when I made the plan.',
+            'The coach marks key moments on the chart and gives me one thing to practice next. In one review, it asked me to mark where gold had recently bounced and check whether my plan depended on the price falling past that point.',
         ],
         gallery: [
             ['tradereps-1.png', 1440, 990, 'Practice plan with entry, stop and two targets marked on the chart'],
             ['tradereps-2.png', 1440, 990, 'Candle replay with the practice orders in place'],
-            ['tradereps-3.png', 1440, 930, 'AI coaching on a practice trade in the local version'],
+            [
+                'tradereps-3.png',
+                1440,
+                930,
+                'AI review of entry timing, stop placement, and profit targets, followed by a practice exercise',
+                'The coach explains why waiting to enter made sense, then flags a risk. The one-minute drop went against a rise on the 15-minute chart.',
+            ],
         ],
     },
     {
