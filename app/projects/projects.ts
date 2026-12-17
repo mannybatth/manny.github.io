@@ -15,9 +15,9 @@ export const projects: Project[] = [
         name: 'LanSchool',
         description: 'A dashboard for teachers to monitor student screens and manage classroom devices.',
         story: [
-            'I led the team that built the teacher portal for LanSchool Air, Lenovo’s cloud-based classroom management software. I continue to build features in Angular that let K–12 teachers view student screens and manage devices from a single dashboard.',
-            'I co-developed On-Task Monitoring to alert teachers when a student’s activity appears unrelated to the lesson. It uses sentence similarity to check how closely the activity matches the teacher’s goal for the class. We also used a large language model to help teachers write clearer learning objectives.',
-            'I managed integrations with Google Classroom, Clever, ClassLink, and Azure Active Directory so schools could use their existing class rosters and sign-in systems.',
+            'I led the team that built LanSchool Air’s teacher portal at Lenovo. K–12 teachers use it to see student screens and manage classroom devices from one place.',
+            'I co-developed On-Task Monitoring, which alerts teachers when a student’s activity appears unrelated to the lesson. I also added an AI feature that helps teachers turn broad lesson goals into clear learning objectives.',
+            'I managed integrations with Google Classroom, Clever, ClassLink, and Azure Active Directory so schools could keep using their existing class rosters and sign-in systems.',
         ],
         links: [
             ['Visit LanSchool Air', 'https://lanschool.com/solutions/lanschool-air'],
@@ -46,9 +46,9 @@ export const projects: Project[] = [
         role: 'Lead engineer · Side project',
         years: '2025–2026',
         story: [
-            'As lead engineer, I built CarrierNest from the ground up. It lets independent truckers and small fleets track a shipment from dispatch to payment.',
-            'When a dispatcher uploads a broker’s rate confirmation PDF, CarrierNest fills in the stops, dates, and rate. The dispatcher checks those details and assigns a driver. Drivers use the iOS or Android app to see their assignments, update delivery status, and upload proof of delivery.',
-            'I integrated GPS tracking and TruckX electronic logging devices. I linked delivery documents, invoices, and payments to each shipment so office staff could see which invoices were unpaid and how much they owed each driver.',
+            'As lead engineer, I built CarrierNest from the ground up so independent truckers and small fleets could manage a shipment from dispatch through payment.',
+            'I automated the paperwork that starts each job. Dispatchers could review the stops, dates, and rate from a broker’s PDF and assign a driver without retyping the details.',
+            'Drivers used the iOS and Android apps to receive assignments and upload proof of delivery. Office staff could track deliveries, see which invoices were unpaid, and check how much they owed each driver.',
         ],
         links: [
             ['Visit CarrierNest', 'https://carriernest.com/'],
@@ -70,9 +70,8 @@ export const projects: Project[] = [
         role: 'Developer · React, TypeScript and Firebase',
         years: '2026',
         story: [
-            'I built JoinVB.com for our weekly pickup volleyball games. Players follow a link, enter their name, and tap an open spot on a team. Several players can share one phone, and no one needs to install an app or create an account.',
-            'A team gets its place in line as soon as the first player signs up. When a court opens, the organizer sends in the next team with at least four players. Smaller teams keep their place while they wait for more players.',
-            'I used Firebase Realtime Database to keep the board in sync across phones and prevent two players from claiming the same spot. Organizers can manage up to 20 teams across six courts.',
+            'I built JoinVB.com for our weekly pickup volleyball games. Players join a team from their phones and can see when they’re up without installing an app or creating an account.',
+            'Organizers can manage up to 20 teams across six courts. When a court opens, they can send the next team that’s ready to play while smaller teams keep their place in line.',
         ],
         gallery: [
             ['joinvb-1.png', 780, 1688, 'Mobile view of two active courts and the next team in line'],
@@ -89,13 +88,12 @@ export const projects: Project[] = [
             ['Related project · TradingView Tools', '/projects/tradingview-tools'],
         ],
         description: 'A trading simulator for testing different strategies against historical gold prices.',
-        role: 'Developer · React, TypeScript and IndexedDB',
+        role: 'Developer · React and TypeScript',
         years: '2026',
         story: [
-            'I built TradeReps to practice trading gold without risking money. Before I see what happens next, I choose when to enter a trade, how much I’m willing to lose, and when to take a profit. I can then watch prices change one minute at a time or skip to the result.',
-            'I can replay the same session to try another strategy. The app saves each replay but measures progress using only first attempts, before I know how prices will move.',
-            'The public demo includes over 179,000 minutes of historical gold prices. I used TradingView’s Lightweight Charts to let traders switch between six timeframes, from one minute to one day. IndexedDB saves progress in the browser.',
-            'I also built an AI coach for the local version. It reviews my plan using only the market data I could see when I made the decision.',
+            'I built TradeReps to practice trading gold without risking money. I plan a trade before I know what happens next, then replay the same session to see how another strategy would have worked.',
+            'The public simulator includes over 179,000 minutes of historical gold prices. It tracks progress from first attempts so a familiar chart doesn’t give me an advantage.',
+            'I also built an AI coach for the local version. It reviews the plan using only the information I had when I made the decision.',
         ],
         gallery: [
             ['tradereps-1.png', 1440, 990, 'Practice plan with entry, stop and two targets marked on the chart'],
@@ -113,13 +111,13 @@ export const projects: Project[] = [
             ['Related project · TradeReps', '/projects/tradereps'],
         ],
         description: 'Real-time signals, strategy testing and automated trading for gold and Bitcoin.',
-        role: 'Developer · Node.js, Python, WebSockets and SQLite',
+        role: 'Developer · Node.js and Python',
         years: '2026',
         story: [
-            'I built a platform that lets me test trading strategies, replay market conditions and automate trades directly from TradingView Desktop.',
-            'My simulator runs four gold strategies side by side on the same live market data. I can compare when each would buy or sell without placing real orders. I also integrated Tradovate so two of those strategies can automatically open and close futures positions based on spot gold signals.',
-            'Six minutes into each 15-minute Bitcoin interval, a model I trained in Python predicts whether the price will finish above or below where it started. My chart shows which signals passed additional checks against Binance and Coinbase data.',
-            'I connected the Bitcoin tools to Polymarket US for paper trading and automated orders. To check whether a simulated trade was realistic, I built a WebSocket recorder that saves prices and order book updates as they arrive. I can replay a session second by second to see how much was available at a given price.',
+            'I built a platform that lets me test trading strategies, replay market conditions, and automate trades directly from TradingView Desktop.',
+            'My simulator runs four gold strategies side by side on the same live market data. I can compare when each would buy or sell without placing real orders. I also integrated Tradovate so two of those strategies can automatically open and close gold futures positions.',
+            'I trained a machine learning model to predict whether Bitcoin will finish a 15-minute interval above or below its opening price. I can review the predictions alongside actual prices on the chart. I also connected the platform to Polymarket US for simulated and automated trading.',
+            'I built a replay tool to check whether simulated trades were realistic. It shows the prices and quantities available at the time of each decision, so I can tell whether an order could have gone through at the expected price.',
         ],
         gallery: [
             [
@@ -127,35 +125,35 @@ export const projects: Project[] = [
                 1431,
                 911,
                 'One-minute gold chart with buy and sell markers, a countdown and the AutoTrade toolbar',
-                'My gold chart shows buy and sell signals alongside a countdown to the next strategy check.',
+                'I can follow buy and sell signals on the gold chart as the market moves.',
             ],
             [
                 'tradingview-tools-strategies.png',
                 752,
                 1020,
                 'AutoTrade controls for Checkpoint Breakout, Combined Baseline, Vector / Sol and Cloud',
-                'All four gold strategies are in simulation here. Only Combined Baseline and Vector / Sol have a live trading option. Sample settings shown.',
+                'I can test all four strategies together and choose which ones can place real orders. Sample settings shown.',
             ],
             [
                 'tradingview-tools-bitcoin.png',
                 826,
                 965,
                 'One-minute Bitcoin chart with gray and colored arrows at six and twelve minutes',
-                'The numbered arrows show when the strategy checked Bitcoin’s direction. Gray marks a model prediction that didn’t pass the filters. Green and red mark signals that did.',
+                'The chart lets me compare Bitcoin price predictions with what happened next.',
             ],
             [
                 'tradingview-tools-paper.png',
                 882,
                 1161,
                 'Bitcoin paper trading panel previewing a limit order and two exit prices',
-                'I built this panel to preview how an order would split across two exit prices on Polymarket US. This paper trading example uses sample quotes and a simulated balance.',
+                'I can preview a Polymarket US trade before placing an order. This example uses sample prices and a simulated balance.',
             ],
             [
                 'tradingview-tools-alerts.png',
                 752,
                 806,
                 'Sound settings for Bitcoin and gold predictions, trading signals and order updates',
-                'I can choose which signals and order updates trigger an audio alert while I’m watching another chart. Sample settings shown.',
+                'Audio alerts let me follow gold and Bitcoin signals while I’m watching another chart. Sample settings shown.',
             ],
         ],
     },
@@ -164,9 +162,8 @@ export const projects: Project[] = [
         name: 'AirStack',
         description: 'A shared directory of team software, setup guides, and subscription costs.',
         story: [
-            'AirStack gave new employees a place to find the apps their team used. Each listing could include setup instructions, training resources, and a list of colleagues who used the app.',
-            'I helped build the web app and Chrome extension as a member of Lenovo’s original AirStack team. The web app let teams organize software by department and track subscription costs. The extension let employees add apps to the directory and manage passwords while browsing.',
-            'I helped new engineers learn the codebase and used Rollbar and Loggly to investigate errors reported by customers.',
+            'I helped build AirStack’s web app and Chrome extension as part of the original team at Lenovo. We gave new employees a directory of the software their team used, with setup guides and colleagues they could ask for help.',
+            'Teams could track subscriptions and costs by department. Employees could add apps to the directory and manage passwords as they browsed.',
         ],
         links: [
             [
@@ -194,8 +191,8 @@ export const projects: Project[] = [
         name: 'yikes Guest App',
         description: 'Hands-free hotel room entry and digital key sharing on iPhone.',
         story: [
-            'I developed the yikes iOS app so hotel guests could check their reservation, get a notification when their room was ready, and unlock the door hands-free. The app communicated with the lock over Bluetooth Low Energy and used AES-128 encryption to protect key data.',
-            'Guests could send a digital key to someone arriving later and see whether that person had accepted it.',
+            'I built the yikes iPhone app so hotel guests could check their reservation, get notified when their room was ready, and unlock the door without taking out their phone.',
+            'Guests could also share a digital room key with someone arriving later and see when they accepted it.',
         ],
         links: [
             ['iOS source', 'https://github.com/mannybatth/GuestApp'],
@@ -220,9 +217,8 @@ export const projects: Project[] = [
         name: 'yikes Staff App',
         description: 'An iOS app for hotel staff to check battery levels and update electronic locks.',
         story: [
-            'I built a dashboard that listed locks by room number so hotel staff could see which ones needed new batteries or software updates.',
-            'I used Swift and Core Bluetooth to let staff update a lock’s firmware from an iPhone. After the lock restarted, the app reconnected to verify the update.',
-            'Staff could also set up new locks and RFID key cards, see when doors were unlocked, and use their phones to unlock rooms.',
+            'I built an iPhone app that showed hotel staff which locks across the property needed new batteries or software updates. Staff could update locks directly from their phones.',
+            'Staff could also set up new locks and key cards, unlock rooms, and check when each door was last unlocked.',
         ],
         links: [
             ['iOS source', 'https://github.com/mannybatth/StaffApp'],
@@ -247,8 +243,8 @@ export const projects: Project[] = [
         name: 'CourseNetworking',
         description: 'Course discussions, private messages, and notifications on iOS and Android.',
         story: [
-            'I developed CourseNetworking’s native iOS app and helped launch its first Android app. Students could follow discussions from all their courses in one place, get notified about replies, and check their messages.',
-            'I built tools in the iOS app that let students create posts, attach photos and YouTube videos, and control who could see their content. Students could share posts with a specific class, make them public, or keep them private.',
+            'I built CourseNetworking’s native iOS app and helped launch its first Android app. Students could follow discussions across all their courses, get notified about replies, and read private messages.',
+            'On iOS, I made it possible to share questions, photos, and YouTube videos with a class or a wider audience. Students could also keep notes private.',
         ],
         links: [
             ['Visit CourseNetworking', 'https://www.thecn.com'],
@@ -278,7 +274,7 @@ export const projects: Project[] = [
         description: 'A Google Glass app for requesting home repairs with photos and voice commands.',
         story: [
             'My team won first place at Angie’s List Hack Day with a Google Glass app that let homeowners request repairs through SnapFix.',
-            'A homeowner could photograph a leaking sink, select the plumbing category, and say which dates worked for a visit. The app sent the photo and the homeowner’s contact information to SnapFix so the repair team could assess the problem before calling to schedule an appointment.',
+            'A homeowner could photograph a leaking sink and describe their availability by voice. The repair team could see the problem before calling to schedule a visit.',
         ],
         links: [['Google Glass source', 'https://github.com/mannybatth/Google-Glass-SnapFix']],
         gallery: [
@@ -333,8 +329,8 @@ export const projects: Project[] = [
         name: 'PandaToss',
         description: 'A physics-based iOS game where players try to launch a panda as far as possible.',
         story: [
-            'Players touch the screen to aim and try different angles to beat their best distance. The game displays height, speed, and distance during each run.',
-            'I built PandaToss with Cocos2d and used Box2D to calculate how the panda moves through the air and bounces off the ground. Between attempts, players can spend in-game currency on upgrades.',
+            'I built PandaToss, an iOS game that challenges players to launch a panda as far as possible. Players can experiment with launch angles and spend in-game currency on upgrades.',
+            'Players can follow the panda’s speed, height, and distance during each flight and try to beat their best score.',
         ],
         links: [['iOS source', 'https://github.com/mannybatth/PandaToss']],
         gallery: [
@@ -350,7 +346,7 @@ export const projects: Project[] = [
         description: 'An iPhone guide to Indianapolis food trucks, locations, and serving hours.',
         story: [
             'A food truck serving lunch downtown might be across town by dinner. I built an iPhone app that let diners choose a time and see which Indianapolis food trucks would be serving nearby.',
-            'Food truck owners marked their stops on a map and entered their hours. I stored their schedules in Parse and used MapKit to show only the trucks serving at the time a diner chose. Diners could tap a pin for details and a link to the menu.',
+            'Owners could publish their stops and serving hours. Diners could check menus and plan a visit before heading out.',
             'IndyFoodTrucks took second place at Appirio’s FeedTheHack hackathon.',
         ],
         links: [
@@ -373,8 +369,7 @@ export const projects: Project[] = [
         name: 'SmartClip',
         description: 'A Chrome extension for saving parts of a web page with a link to the original.',
         story: [
-            'My teammate and I built SmartClip so readers could save selected text, images, and links from a web page. Someone reading a recipe, for example, could save the ingredients and a photo together, add a tag, and keep a link to the full recipe.',
-            'We used the SmartFile API to save clips in a personal online library. Readers could select a clip and read it without reopening the original page.',
+            'My teammate and I built a Chrome extension that lets readers save just the parts of a web page they want to keep. Someone reading a recipe could save the ingredients and a photo together, then return to the full recipe later.',
             'SmartClip won the $10,000 grand prize at the 2013 SmartFile Platform Bake-Off.',
         ],
         links: [
@@ -391,10 +386,10 @@ export const projects: Project[] = [
     {
         slug: 'autopi',
         name: 'AutoPi',
-        description: 'A Raspberry Pi home automation system with web and Android controls.',
+        description: 'Remote home monitoring and automation on the web and Android.',
         story: [
-            'I connected a Django web app to a Raspberry Pi so homeowners could control lights, blinds, and door alarms remotely. They could make changes immediately, schedule them for later, or watch a live camera feed in the browser.',
-            'I also built an Android app that showed which lights were on and which alarms were armed. From their phones, homeowners could control the lights, adjust the blinds, or arm individual door and window alarms. I used Google Cloud Messaging to send notifications.',
+            'I built AutoPi so homeowners could check on their homes and control lights, blinds, and alarms while they were away.',
+            'The web app let them schedule changes and watch a live camera feed. With the Android app, they could check which lights were on, arm individual doors and windows, and receive alerts.',
         ],
         links: [['Android source', 'https://github.com/mannybatth/AutoPiAndroid']],
         gallery: [['auto-pi-1.png', 320, 97]],

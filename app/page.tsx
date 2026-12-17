@@ -13,67 +13,68 @@ export default function AboutMeHome() {
                 <h1>Manpreet “Manny” Singh</h1>
                 <h3>Full Stack Software Engineer</h3>
 
-                <br />
-                <p>
-                    Self-proclaimed hacker junky. Hackathon enthusiast. Creative engineer with a focus on design. Colts
-                    fan. Lover of folk music. Favorite language is Swift. Apple & Tesla fanboy.
-                </p>
-
-                <p>
-                    I love bringing ideas to life. I have a passion for creating any kind of software, large or small,
-                    that helps improve peoples lives. Always hungry to learn about new technology and better ways to do
-                    things. In todays world, technology is the center of success and progress. Technology done right can
-                    be powerful for an individual/business.
-                </p>
-
+                <div className="mt-5 space-y-4 leading-6">
+                    <p>
+                        I’ve been building web and mobile products since 2011. At Lenovo, I led the team that built{' '}
+                        <a href={`${REPO_PREFIX}/projects/lanschool`}>LanSchool Air’s teacher portal</a>. I also built{' '}
+                        <a href={`${REPO_PREFIX}/projects/carriernest`}>CarrierNest</a> to help small trucking companies
+                        manage deliveries from dispatch through payment.
+                    </p>
+                    <p>
+                        For our weekly pickup volleyball games, I built{' '}
+                        <a href={`${REPO_PREFIX}/projects/joinvb`}>JoinVB</a> so players can see when they’re up and
+                        organizers can manage up to six courts.
+                    </p>
+                    <p>I love hackathons, folk music, and the Indianapolis Colts. Swift is my favorite language.</p>
+                </div>
                 <br />
                 <h2>Skills</h2>
-
-                <p>
-                    Swift · Objective-C · JavaScript · TypeScript · Python · Java · C# · MERN/MEAN Stack · Node.js ·
-                    React.js · Next.js · Angular · Vue.js · Xamarin · React Native · Flutter · HTML5 · CSS3 ·
-                    TailwindCSS · Bootstrap · Git · Xcode · Android Studio · Sketch · OOP · FP · MongoDB · PostgreSQL ·
-                    AWS · OpenAI · Google Cloud · Vertex AI · Heroku · Vercel · Firebase · Docker · Linux · Windows ·
-                    macOS · iOS · Android
-                </p>
-
+                <ul className="mt-2 space-y-1">
+                    <li>
+                        <strong>Web and mobile</strong> · Angular, React, Next.js, Node.js, iOS, Android
+                    </li>
+                    <li>
+                        <strong>Languages</strong> · TypeScript, JavaScript, Python, Swift, Objective-C, Java, C#, SQL
+                    </li>
+                    <li>
+                        <strong>Cloud and data</strong> · AWS, Google Cloud, Firebase, PostgreSQL, MongoDB
+                    </li>
+                </ul>
                 <br />
                 <h2>Past Hackathons</h2>
 
-                <ul className="list-disc list-inside sm:list-outside">
+                <ul className="mt-2 space-y-2 list-disc list-inside sm:list-outside">
                     <li>
-                        First place winner of{' '}
+                        Grand prize at the{' '}
                         <a
                             href="https://news.cision.com/smartfile/r/smartfile-announces-winners-of-2013-smartfile-platform-bake-off%2Cc9408228"
                             target="_blank"
                         >
                             2013 SmartFile Platform Bake-Off
                         </a>{' '}
-                        for creating <a href={`${REPO_PREFIX}/projects/smartclip`}>SmartClip</a>, a Google Chrome
-                        extension that enables you to capture text, links, and images from articles and save them for
-                        later reading.
+                        for creating <a href={`${REPO_PREFIX}/projects/smartclip`}>SmartClip</a>, a Chrome extension for
+                        saving excerpts, images, and links from articles.
                     </li>
                     <li>
-                        First place in{' '}
+                        First place at{' '}
                         <a
                             href="https://www.marketscreener.com/quote/stock/ANGI-HOMESERVICES-INC-9431478/news/Angie-List-Team-GlassWorks-Cracks-the-Best-Code-at-Angie-s-List-Inaugural-Hack-Day-18549337/"
                             target="_blank"
                         >
                             Angie’s List Hack Day
                         </a>{' '}
-                        event. Created the first{' '}
-                        <a href={`${REPO_PREFIX}/projects/snapfix`}>Google Glass app for Angie&apos;s List SnapFix</a>.
+                        for the first <a href={`${REPO_PREFIX}/projects/snapfix`}>Google Glass app for SnapFix</a>.
                     </li>
                     <li>
-                        Second place winner in{' '}
+                        Second place at{' '}
                         <a
                             href="https://web.archive.org/web/20140826211010/https://www.topcoder.com/blog/feedthehack-hackathon/"
                             target="_blank"
                         >
-                            FeedTheHack hackathon by Appirio
+                            Appirio’s FeedTheHack
                         </a>{' '}
                         for <a href={`${REPO_PREFIX}/projects/indy-food-trucks`}>IndyFoodTrucks</a>, an iOS app that
-                        allowed food truck customers to find their favorite food trucks throughout Indy.
+                        helped diners find nearby food trucks in Indianapolis.
                     </li>
                 </ul>
             </div>
