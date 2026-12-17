@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">How Single Path connected a hotel lock to the cloud</title>
+  <desc id="desc">The yikes guest app carried data in both directions between a hotel room lock and the yikes service on AWS. Hotels no longer had to install two additional hardware components.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101e3b"/><stop offset="1" stop-color="#183862"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1.6" fill="#a1ceff" opacity=".15"/>
+    </pattern>
+    <g id="link" fill="none" stroke="#63e6d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+      <path d="M0 0h160l-16-16m16 16-16 16M160 48H0l16-16M0 48l16 16"/>
+    </g>
+  </defs>
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <rect width="1200" height="640" fill="url(#dots)"/>
+  <g fill="#193c62" stroke="#365983" stroke-width="3">
+    <circle cx="189" cy="245" r="132"/><circle cx="1011" cy="245" r="132"/>
+    <circle cx="600" cy="245" r="154" fill="#144568" stroke="#407d96"/>
+  </g>
+  <use href="#link" x="304" y="221"/><use href="#link" x="736" y="221"/>
+  <rect x="152" y="145" width="96" height="200" rx="18" fill="#ffce86"/>
+  <rect x="162" y="155" width="76" height="88" rx="12" fill="#102746"/>
+  <path d="M183 198l11 11 23-25" stroke="#67ebd1" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="200" cy="293" r="28" fill="#c47742"/>
+  <rect x="87" y="281" width="125" height="24" rx="12" fill="#fff6e5"/>
+  <rect x="509" y="86" width="182" height="318" rx="32" fill="#0b1831" stroke="#8addec" stroke-width="4"/>
+  <rect x="519" y="96" width="162" height="298" rx="24" fill="#c6fff6"/>
+  <rect x="567" y="103" width="66" height="10" rx="5" fill="#10243f"/>
+  <circle cx="600" cy="231" r="57" fill="#116c79"/>
+  <g transform="translate(600 231) rotate(-43)" fill="none" stroke="#faffff" stroke-width="11">
+    <circle cx="-20" r="18"/><path d="M-2 0h41v17M21 0v13"/>
+  </g>
+  <rect x="556" y="318" width="88" height="9" rx="4.5" fill="#63c7bf"/>
+  <rect x="569" y="377" width="62" height="5" rx="2.5" fill="#143a53"/>
+  <path d="M961 309a47 47 0 0 1-8-93 62 62 0 0 1 122 8 43 43 0 0 1-9 85Z" fill="#e0efff"/>
+  <g fill="#214678">
+    <rect x="969" y="212" width="84" height="32" rx="7"/>
+    <rect x="969" y="251" width="84" height="32" rx="7"/>
+  </g>
+  <g fill="#66efd0"><circle cx="986" cy="228" r="5"/><circle cx="986" cy="267" r="5"/></g>
+  <g stroke="#b9d4f8" stroke-width="5" stroke-linecap="round"><path d="M1010 228h27M1010 267h27"/></g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g fill="#fff" font-weight="bold" font-size="43">
+      <text x="189" y="489">Door lock</text><text x="600" y="489">Guest’s phone</text><text x="1011" y="489">Cloud service</text>
+    </g>
+    <g fill="#b5d2ef" font-size="35">
+      <text x="189" y="546">Hotel room</text><text x="600" y="546">yikes Guest App</text><text x="1011" y="546">AWS</text>
+    </g>
+  </g>
+</svg>

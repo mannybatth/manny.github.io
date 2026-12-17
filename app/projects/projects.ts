@@ -232,6 +232,29 @@ export const projects: Project[] = [
         ],
     },
     {
+        slug: 'yikes-single-path',
+        name: 'Single Path IoT Architecture',
+        description: 'How yikes cut hotel lock installation costs by 40% using guests’ phones.',
+        role: 'Software Engineer · yikes',
+        story: [
+            'When a hotel installed the yikes keyless entry system, it needed two extra pieces of hardware to connect the door locks to the cloud. I helped develop Single Path so the phones guests already used as room keys could handle that connection.',
+            'The yikes app securely relayed data between the locks and our cloud service on AWS. Hotels no longer had to install either component, which cut total installation costs by 40%.',
+        ],
+        links: [
+            ['yikes Guest App', '/projects/yikes-guest'],
+            ['yikes Staff App', '/projects/yikes-staff'],
+        ],
+        gallery: [
+            [
+                'yikes-single-path-diagram.svg',
+                1200,
+                640,
+                'diagram of a guest’s phone connecting a hotel room lock to the yikes cloud service',
+                'The guest’s phone could relay lock status reports to the cloud and carry software updates back to the lock.',
+            ],
+        ],
+    },
+    {
         slug: 'yikes-guest',
         name: 'yikes Guest App',
         description: 'Hands-free hotel room entry and digital key sharing on iPhone.',
@@ -246,6 +269,7 @@ export const projects: Project[] = [
                 'https://web.archive.org/web/20190808100210/https://apps.apple.com/us/app/yikes/id537680360',
             ],
             ['yikes Staff App', '/projects/yikes-staff'],
+            ['Single Path IoT Architecture', '/projects/yikes-single-path'],
         ],
         gallery: [
             ['yikes-guest-app-1.jpg', 480, 852],
@@ -268,6 +292,7 @@ export const projects: Project[] = [
         links: [
             ['iOS source', 'https://github.com/mannybatth/StaffApp'],
             ['yikes Guest App', '/projects/yikes-guest'],
+            ['Single Path IoT Architecture', '/projects/yikes-single-path'],
         ],
         gallery: [
             ['yikes-staff-app-1.jpg', 480, 854],
