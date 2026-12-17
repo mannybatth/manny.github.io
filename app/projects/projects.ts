@@ -6,7 +6,7 @@ export type Project = {
     years?: string;
     story: string[];
     links: [label: string, href: string][];
-    gallery?: [filename: string, width: number, height: number, alt?: string][];
+    gallery?: [filename: string, width: number, height: number, alt?: string, caption?: string][];
 };
 
 export const projects: Project[] = [
@@ -111,24 +111,65 @@ export const projects: Project[] = [
             ['Tradovate', 'https://www.tradovate.com/'],
             ['Related project · TradeReps', '/projects/tradereps'],
         ],
-        description: 'Automated gold futures trading with TradingView and Tradovate.',
-        role: 'Developer · Node.js, Python and SQLite',
+        description: 'A platform for testing gold trading strategies and automating futures orders.',
+        role: 'Developer · Node.js, Python, and SQLite',
         years: '2026',
         story: [
-            'I built these tools to test and run four gold futures strategies using market data from TradingView Desktop. The charts show where each strategy would open and close a trade. I also highlighted price ranges where the market might reverse direction and added a probability estimate for each range.',
-            'I can replay past sessions or simulate trades as prices change. When I turn on automated trading, the software checks account limits and sends orders through TradingView’s connection to Tradovate. If Tradovate fills only part of an order, the software adjusts the exit order to match the number of contracts I hold.',
-            'After a restart, the software checks its saved orders against Tradovate’s records before it resumes trading. This helps prevent duplicate orders.',
+            'I built TradingView Tools to see how gold trading strategies hold up when they run in real time. My dashboard compares four strategies over the same trading sessions and keeps historical backtests separate from real-time simulations. I can compare results after trading costs, see each strategy’s largest decline from a peak, and inspect individual trades.',
+            'A local Model Context Protocol (MCP) server I wrote captures charts and market data from TradingView Desktop in the background. I also trained a machine learning model in Python to estimate the chance of a five-point bounce when gold first reaches a price range marked on the chart. Before retraining, I check those predictions against what happened next.',
+            'For strategies that support automated trading, the software turns signals from spot gold (XAUUSD) into Gold (GC) or Micro Gold (MGC) futures orders. It checks account limits and sends orders through TradingView’s connection to Tradovate.',
+            'If an order fills only partially, the software adjusts the exit order to match the contracts I hold. After a restart, it compares its SQLite order history with Tradovate’s records to avoid submitting duplicate orders.',
         ],
         gallery: [
+            [
+                'tradingview-tools-dashboard.png',
+                1920,
+                1359,
+                'Strategy comparison table and cumulative results chart for four simulated strategies',
+                'Strategy performance dashboard with sample data.',
+            ],
+            [
+                'tradingview-tools-controls.png',
+                768,
+                1624,
+                'AutoTrade panel with four strategies, contract settings, and a daily account limit',
+                'The AutoTrade panel lets me choose which strategies to simulate and set contract sizes for broker orders. Demo settings shown.',
+            ],
+            [
+                'tradingview-tools-2.png',
+                2087,
+                922,
+                'Two spot-gold charts with a tooltip explaining a price bounce estimate',
+                'The chart shows the model’s bounce estimate and which factors raised or lowered it.',
+            ],
+            [
+                'tradingview-tools-broker.png',
+                724,
+                1034,
+                'Custom order panel showing two sample fills for Micro Gold futures through Tradovate',
+                'My order panel shows how a spot gold signal maps to Micro Gold futures orders through Tradovate. This example uses sample orders.',
+            ],
+            [
+                'tradingview-tools-history.png',
+                1920,
+                1095,
+                'Sample trade history with replay and simulation labels and an expanded trade',
+                'Expanding a trade shows its entry, exit, and costs. This sample history includes both replays and simulations.',
+            ],
             [
                 'tradingview-tools-1.png',
                 2087,
                 874,
                 'Historical gold replay with supply and demand zones on two timeframes',
+                'I can replay the same market session on two timeframes to review when a signal appeared.',
             ],
-            ['tradingview-tools-2.png', 2087, 922, 'Demand zone tooltip showing the factors behind a bounce estimate'],
-            ['tradingview-tools-3.png', 2087, 962, 'Simulated entry and exit signals on the one-minute chart'],
-            ['tradingview-tools-4.png', 2121, 962, 'Trend changes and trade levels on linked gold charts'],
+            [
+                'tradingview-tools-3.png',
+                2087,
+                962,
+                'Simulated entry and exit signals on the one-minute chart',
+                'These chart markers show simulated entries, exits, and skipped signals on spot gold.',
+            ],
         ],
     },
     {

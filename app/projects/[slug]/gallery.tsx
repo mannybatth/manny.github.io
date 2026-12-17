@@ -13,7 +13,8 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
     const dialog = useRef<HTMLDialogElement>(null);
     const swipe = useRef<{ x: number; y: number } | null>(null);
     const [index, setIndex] = useState(0);
-    const [file, width, height, alt] = images[index];
+    const [file, width, height, alt, caption] = images[index];
+    const coverCaption = images[0][4];
     const count = images.length;
     const move = (delta: number) => setIndex((current) => (current + delta + count) % count);
 
@@ -52,6 +53,7 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
     return (
         <div id="gallery" className={styles.gallery}>
             {preview(0)}
+            {coverCaption && <p className={styles.caption}>{coverCaption}</p>}
             {count > 1 && <div className={styles.previews}>{images.slice(1, 5).map((_, i) => preview(i + 1))}</div>}
             <button className={styles.open} aria-haspopup="dialog" onClick={() => show(0)}>
                 <Icon name="expand" size={16} />
@@ -108,6 +110,11 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
                         src={imageUrl(file)}
                     />
                 </div>
+                {caption && (
+                    <p className={styles.caption} aria-live="polite">
+                        {caption}
+                    </p>
+                )}
                 {count > 1 && (
                     <div className={styles.controls}>
                         <button onClick={() => move(-1)} aria-label="Previous image">

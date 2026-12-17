@@ -161,6 +161,23 @@
     padding: 1.5rem;
     object-fit: scale-down;
 }
+.caption {
+    width: 100%;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--muted);
+    text-wrap: pretty;
+}
+.gallery > .caption {
+    margin-top: -0.375rem;
+}
+.viewer .caption {
+    color: #e1e5ea;
+    max-width: 42rem;
+    margin: 0 auto 0.75rem;
+    text-align: center;
+    text-wrap: balance;
+}
 .previews {
     gap: 0.5rem;
     min-width: 0;
