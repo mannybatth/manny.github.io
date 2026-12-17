@@ -66,13 +66,13 @@ export const projects: Project[] = [
         slug: 'joinvb',
         name: 'JoinVB.com',
         links: [['Open JoinVB.com', 'https://joinvb.com/']],
-        description: 'Live team signups, waiting lists and court rotations for pickup volleyball.',
+        description: 'A live pickup volleyball board showing open spots, active courts and who plays next.',
         role: 'Developer · React, TypeScript and Firebase',
         years: '2026',
         story: [
-            'Our volleyball group uses JoinVB.com every week at open play. I built it so players can see which teams are on court, who’s next and where there’s an open spot.',
-            'Players follow a link and tap a spot to join without installing an app or creating an account. Several players can share one phone. The first signup puts a team in line. If it has fewer than four players when a court opens, the next ready team plays and the first team keeps its place.',
-            'Organizers can run up to 20 teams across six courts. I used Firebase Realtime Database to keep everyone’s board in sync and prevent two players from claiming the same spot.',
+            'I built JoinVB.com for our weekly volleyball games. Players open a link on their phones, enter a name and tap an open spot. They can share a phone, and nobody needs to install an app or create an account.',
+            'I designed the rotation so an incomplete team can keep its place without leaving a court idle. The first signup puts a team in line. When a game ends, the organizer assigns the next team with at least four players. Smaller teams keep their place as they fill up.',
+            'The board supports 20 teams across six courts. I used Firebase Realtime Database to sync every phone and prevent two players from claiming the same spot.',
         ],
         gallery: [
             ['joinvb-1.png', 780, 1688, 'Mobile view of two active courts and the next team in line'],
@@ -88,13 +88,14 @@ export const projects: Project[] = [
             ['Try TradeReps', 'https://mannybatth.github.io/tradereps/'],
             ['Related project · TradingView Tools', '/projects/tradingview-tools'],
         ],
-        description: 'A trading simulator for practicing strategies on historical gold charts.',
+        description: 'A trading simulator for replaying the same gold chart with different strategies.',
         role: 'Developer · React, TypeScript and IndexedDB',
         years: '2026',
         story: [
-            'I built TradeReps to practice trading gold without risking money. The simulator hides future prices while I plan a trade. I can then replay the market one candle at a time and go back to try another approach on the same chart.',
-            'The public demo runs entirely in the browser. I used TradingView’s Lightweight Charts to let traders switch between six timeframes using the same dataset of over 179,000 one-minute price bars. Traders can drag stops and targets directly on the chart. IndexedDB saves progress on the device and tracks first attempts separately from retries.',
-            'I also built an AI coach for the local version. It reviews the entry, stop and targets using only the information available when the trader made the decision.',
+            'I built TradeReps to practice trading gold without risking money. I can mark an entry, stop and target on a chart, reveal one candle at a time and replay the same session with a different plan.',
+            'Replaying a chart lets me compare strategies, but it also means I know what happened next. I built the progress tracker to score first attempts separately so retries won’t inflate my results.',
+            'The public demo runs in the browser. I used TradingView’s Lightweight Charts to display over 179,000 one-minute price bars across six timeframes and IndexedDB to save progress on the device.',
+            'In the local version, an AI coach reviews each plan using only the market data visible when I made the decision. That lets it critique my reasoning without knowing how the trade turned out.',
         ],
         gallery: [
             ['tradereps-1.png', 1440, 990, 'Practice plan with entry, stop and two targets marked on the chart'],
@@ -133,10 +134,11 @@ export const projects: Project[] = [
     {
         slug: 'airstack',
         name: 'AirStack',
-        description: 'A shared directory of team software, access instructions and subscription costs.',
+        description: 'A team software directory with setup guides, password management and spending reports.',
         story: [
-            'I helped build Lenovo’s AirStack web app and Chrome extension on the original front-end team. Teams could group apps by department, share setup instructions and see what they spent on subscriptions.',
-            'The Chrome extension let employees add apps to their directory and manage passwords while browsing. I later helped onboard engineers and investigate production issues with Rollbar and Loggly.',
+            'When someone joined a team, AirStack gave them one place to find the software they needed. They could open an app’s listing to read setup instructions, follow links to training material and see who else used it.',
+            'As part of Lenovo’s original AirStack team, I helped build the web app and Chrome extension. Teams grouped tools by department and tracked subscription costs in the web app. The extension let employees add apps and manage passwords while browsing.',
+            'I later helped new engineers learn the codebase and used Rollbar and Loggly to trace bugs reported by customers.',
         ],
         links: [
             [
@@ -162,10 +164,10 @@ export const projects: Project[] = [
     {
         slug: 'yikes-guest',
         name: 'yikes Guest App',
-        description: 'Hands-free hotel room entry and shared digital keys on iPhone.',
+        description: 'An iPhone room key that hotel guests could share with a travel companion.',
         story: [
-            'I developed the yikes iOS app so guests could unlock their hotel room over Bluetooth Low Energy without taking out a key card. They could also share a digital key with another guest and see whether the invitation had been accepted.',
-            'I used AES-128 encryption to protect key data. The companion yikes Staff App gave hotel employees a way to maintain the locks.',
+            'I developed the yikes iOS app so guests could see their reservation, get a notification when their room was ready and unlock the door hands-free. The app communicated with the lock over Bluetooth Low Energy and protected key data with AES-128 encryption.',
+            'Guests arriving at different times could share a room key from the app. The recipient could accept the invitation on their phone. The sender could see which invitations were still pending.',
         ],
         links: [
             ['iOS source', 'https://github.com/mannybatth/GuestApp'],
@@ -188,10 +190,11 @@ export const projects: Project[] = [
     {
         slug: 'yikes-staff',
         name: 'yikes Staff App',
-        description: 'An iOS dashboard for installing hotel locks and tracking battery and firmware status.',
+        description: 'An iOS app for finding and updating hotel locks that need maintenance.',
         story: [
-            'I built the yikes Staff App to help hotel employees find locks that needed attention. The dashboard showed battery levels and pending firmware updates by room.',
-            'Staff could install hardware, update lock firmware over the air, configure RFID access and review unlock activity. They could also use their own mobile keys to enter authorized rooms.',
+            'I built a property-wide dashboard that showed hotel staff how many locks needed attention. Staff could narrow the list to individual rooms, check battery levels and see which locks needed firmware updates.',
+            'I used Swift and Core Bluetooth to handle over-the-air updates. The app tracked each transfer, then reconnected after the lock restarted to verify the update.',
+            'Staff could also register new locks, configure RFID access, review unlock activity and use mobile keys for rooms they were authorized to enter.',
         ],
         links: [
             ['iOS source', 'https://github.com/mannybatth/StaffApp'],
@@ -214,10 +217,10 @@ export const projects: Project[] = [
     {
         slug: 'coursenetworking',
         name: 'CourseNetworking',
-        description: 'Course discussions, messages and notifications on iOS and Android.',
+        description: 'Mobile course discussions where students choose who can see each post.',
         story: [
-            'I built CourseNetworking’s native iOS app and worked with the team on its first Android release. Students and instructors could switch between courses, publish posts and choose who could see them.',
-            'The home feed brought discussions from different courses together. Students could follow replies through notifications and check course messages between classes.',
+            'I built CourseNetworking’s native iOS app and worked with the team on its first Android release. A single feed brought together posts from a student’s courses, with notifications for replies and an inbox for messages.',
+            'On iOS, I built a post editor that let students attach photos and YouTube videos and choose an audience before publishing. They could share a question with a specific class, post publicly or keep a note private.',
         ],
         links: [
             ['Visit CourseNetworking', 'https://www.thecn.com'],
@@ -244,10 +247,10 @@ export const projects: Project[] = [
     {
         slug: 'snapfix',
         name: 'Google Glass SnapFix',
-        description: 'A Google Glass app for requesting a home repair with a photo.',
+        description: 'Home repair requests by photo and voice on Google Glass.',
         story: [
-            'My team won first place at Angie’s List Hack Day with a Google Glass app for SnapFix. A homeowner could photograph a problem, choose a repair category and suggest an appointment date from Glass.',
-            'The app sent the photo and contact information to SnapFix so the team could follow up and schedule the repair.',
+            'My team won first place at Angie’s List Hack Day with a Google Glass app for SnapFix. We used the camera and voice input so homeowners could report a problem without typing on a phone.',
+            'For example, a homeowner could photograph a leaking sink, select Plumbing and speak two possible appointment dates. The app sent the photo and contact details to SnapFix so the repair team could see the problem before calling to schedule a visit.',
         ],
         links: [['Google Glass source', 'https://github.com/mannybatth/Google-Glass-SnapFix']],
         gallery: [
@@ -273,10 +276,10 @@ export const projects: Project[] = [
     {
         slug: 'burn-journey',
         name: 'Burn Journey',
-        description: 'An iPad guide that helps children prepare for bandage changes and surgery.',
+        description: 'An interactive iPad tour of burn care for children preparing for treatment.',
         story: [
-            'I developed Burn Journey to show children what to expect during burn care. They could explore the operating room, meet the hospital staff and walk through a bandage change on an iPad.',
-            'In one game, children turn over cards to match pictures of equipment they’ll see during treatment.',
+            'I developed Burn Journey to help children picture a bandage change or a trip to the operating room before it happened. They could explore illustrated hospital rooms and meet the people who would care for them.',
+            'I turned parts of the visit into hands-on activities. Children could dress a clinician in gloves and a mask, decorate a breathing mask and practice placing a bandage on a character’s arm.',
         ],
         links: [
             [
@@ -300,10 +303,10 @@ export const projects: Project[] = [
     {
         slug: 'panda-toss',
         name: 'PandaToss',
-        description: 'A physics-based iOS game about launching a panda as far as possible.',
+        description: 'An iOS arcade game where players find the launch angle that sends a panda farthest.',
         story: [
-            'I built PandaToss with Cocos2d and Box2D. Players adjust the launch angle and try to beat their previous distance.',
-            'The game tracks distance, height and speed as the panda flies and bounces through the level. Players can spend in-game currency on upgrades between attempts.',
+            'I built PandaToss with Cocos2d and Box2D. Players aim by touch and try to beat their best distance by balancing the height of the first launch against the ground they cover with each bounce.',
+            'I translated touch input into a launch angle and used the physics engine to simulate the flight and collisions. The game displays height, speed and distance during each run. Players can spend in-game currency on upgrades between attempts.',
         ],
         links: [['iOS source', 'https://github.com/mannybatth/PandaToss']],
         gallery: [
@@ -316,10 +319,11 @@ export const projects: Project[] = [
     {
         slug: 'indy-food-trucks',
         name: 'IndyFoodTrucks',
-        description: 'An Indianapolis food truck map with locations and serving times posted by vendors.',
+        description: 'An Indianapolis food truck map that shows who’s serving when you plan to eat.',
         story: [
-            'I built an iPhone app that connected Indianapolis food truck operators with nearby diners. Operators could check in at their current location or mark a future stop on a map and enter their serving hours.',
-            'Diners could see nearby trucks, check the menu and plan when to visit. IndyFoodTrucks took second place at Appirio’s FeedTheHack hackathon.',
+            'A truck parked downtown at lunch might be across town by dinner. I built an iPhone app that let diners pick a time and see which Indianapolis food trucks would be serving nearby.',
+            'Operators marked each stop on a map and entered their serving hours. I stored those schedules in Parse and filtered the MapKit pins by the diner’s selected time. Tapping a pin opened the truck’s details and menu link.',
+            'IndyFoodTrucks took second place at Appirio’s FeedTheHack hackathon.',
         ],
         links: [
             ['iOS source', 'https://github.com/mannybatth/IndyFoodTruck-iOS'],
@@ -339,10 +343,11 @@ export const projects: Project[] = [
     {
         slug: 'smartclip',
         name: 'SmartClip',
-        description: 'A Chrome extension for saving and organizing excerpts from web pages.',
+        description: 'A Chrome extension that saves selected text, images and links with their source.',
         story: [
-            'My teammate and I built SmartClip so readers could save the part of a page they wanted to revisit. The Chrome extension captured selected text, images and links, along with the source URL.',
-            'We used the SmartFile API to store clips in a web library where readers could tag and review them. We won the $10,000 grand prize at the 2013 SmartFile Platform Bake-Off.',
+            'My teammate and I built SmartClip for readers who wanted to save just part of a page. For example, someone reading a recipe could clip the ingredients and a photo, tag the clipping and keep a link back to the original recipe.',
+            'We connected the Chrome extension to a web library through the SmartFile API. Readers could pick a clip from the list and see the saved content alongside it without reopening the original page.',
+            'SmartClip won the $10,000 grand prize at the 2013 SmartFile Platform Bake-Off.',
         ],
         links: [
             [
@@ -358,10 +363,10 @@ export const projects: Project[] = [
     {
         slug: 'autopi',
         name: 'AutoPi',
-        description: 'Web and Android controls for a Raspberry Pi home automation system.',
+        description: 'Web and Android controls for lights, blinds and alarms connected to a Raspberry Pi.',
         story: [
-            'I connected a Django web app to a Raspberry Pi so homeowners could control lights, blinds and door alarms remotely. They could schedule changes and watch a live camera feed in the browser.',
-            'The Android app let homeowners adjust lights and blinds, arm door and window alarms and receive push notifications through Google Cloud Messaging.',
+            'I connected a Raspberry Pi to a Django web app so homeowners could operate lights, blinds and door alarms while away from home. They could set a schedule, make an immediate change or check a live camera feed in the browser.',
+            'I built an Android companion app that loaded each device’s name and current state. Homeowners could see which lights were on, adjust the blinds or arm individual door and window alarms. I used Google Cloud Messaging for push notifications.',
         ],
         links: [['Android source', 'https://github.com/mannybatth/AutoPiAndroid']],
         gallery: [['auto-pi-1.png', 320, 97]],
