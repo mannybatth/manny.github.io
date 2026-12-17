@@ -53,7 +53,7 @@ function ProjectNavigation({ index }: { index: number }) {
 
 export default function ProjectPage({ params }: ProjectPageProps) {
     const project = getProject(params.slug);
-    const byline = [project.role, project.years].filter(Boolean).join(' · ').replaceAll(' · ', '\u00a0·\u00a0');
+    const byline = project.role?.replaceAll(' · ', '\u00a0·\u00a0');
     return (
         <article id="project-detail" className={styles.project}>
             <ProjectNavigation index={projects.indexOf(project)} />

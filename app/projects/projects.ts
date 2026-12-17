@@ -3,7 +3,6 @@ export type Project = {
     name: string;
     description: string;
     role?: string;
-    years?: string;
     story: string[];
     links: [label: string, href: string][];
     gallery?: [filename: string, width: number, height: number, alt?: string, caption?: string][];
@@ -45,7 +44,6 @@ export const projects: Project[] = [
         name: 'Dev Detective',
         description: 'An AI morning briefing for macOS that prioritizes email and GitHub activity.',
         role: 'Developer · Hackathon project',
-        years: '2026',
         story: [
             'As part of Lenovo’s company-wide hackathon, we built Dev Detective to help developers see who’s waiting on them and decide what to tackle first each morning.',
             'When you first unlock your Mac for the day, Dev Detective reviews the past 48 hours of Apple Mail and GitHub activity. It ranks urgent requests, pending code reviews, and failed builds, then explains why each one matters. By default, the AI runs on your Mac.',
@@ -88,7 +86,6 @@ export const projects: Project[] = [
         name: 'CarrierNest',
         description: 'Dispatch, delivery tracking, and billing for small trucking companies.',
         role: 'Lead engineer · Side project',
-        years: '2025–2026',
         story: [
             'As lead engineer, I built CarrierNest from the ground up so independent truckers and small fleets could manage a shipment from dispatch through payment.',
             'I automated the paperwork that starts each job. Dispatchers could review the stops, dates, and rate from a broker’s PDF and assign a driver without retyping the details.',
@@ -112,7 +109,6 @@ export const projects: Project[] = [
         links: [['Open JoinVB.com', 'https://joinvb.com/']],
         description: 'Live team signups and court rotations for pickup volleyball.',
         role: 'Developer · React, TypeScript and Firebase',
-        years: '2026',
         story: [
             'I built JoinVB.com for our weekly pickup volleyball games. Players join a team from their phones and can see when they’re up without installing an app or creating an account.',
             'Organizers can manage up to 20 teams across six courts. When a court opens, they can send the next team that’s ready to play while smaller teams keep their place in line.',
@@ -133,7 +129,6 @@ export const projects: Project[] = [
         ],
         description: 'A trading simulator for testing different strategies against historical gold prices.',
         role: 'Developer · React and TypeScript',
-        years: '2026',
         story: [
             'I built TradeReps to practice trading gold without risking money. I plan a trade before I know what happens next, then replay the same session to see how another strategy would have worked.',
             'The public simulator includes over 179,000 minutes of historical gold prices. It tracks progress from first attempts so a familiar chart doesn’t give me an advantage.',
@@ -156,7 +151,6 @@ export const projects: Project[] = [
         ],
         description: 'Real-time signals, strategy testing and automated trading for gold and Bitcoin.',
         role: 'Developer · Node.js and Python',
-        years: '2026',
         story: [
             'I built a platform that lets me test trading strategies, replay market conditions, and automate trades directly from TradingView Desktop.',
             'My simulator runs four gold strategies side by side on the same live market data. I can compare when each would buy or sell without placing real orders. I also integrated Tradovate so two of those strategies can automatically open and close gold futures positions.',
@@ -414,7 +408,7 @@ export const projects: Project[] = [
         description: 'A Chrome extension for saving parts of a web page with a link to the original.',
         story: [
             'My teammate and I built a Chrome extension that lets readers save just the parts of a web page they want to keep. Someone reading a recipe could save the ingredients and a photo together, then return to the full recipe later.',
-            'SmartClip won the $10,000 grand prize at the 2013 SmartFile Platform Bake-Off.',
+            'SmartClip won the $10,000 grand prize at the SmartFile Platform Bake-Off.',
         ],
         links: [
             [
