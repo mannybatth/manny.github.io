@@ -40,6 +40,42 @@ export const projects: Project[] = [
         role: 'Full Stack Software Engineer · Lenovo Software',
     },
     {
+        slug: 'dev-detective',
+        name: 'Dev Detective',
+        description: 'An AI morning briefing for macOS that prioritizes email and GitHub activity.',
+        role: 'Developer · Hackathon project',
+        years: '2026',
+        story: [
+            'Three teammates and I built Dev Detective to help developers see who’s waiting on them and decide what to tackle first each morning.',
+            'When you first unlock your Mac for the day, Dev Detective reviews the past 48 hours of Apple Mail and GitHub activity. It ranks urgent requests, pending code reviews, and failed builds, then explains why each one matters. By default, the AI runs on your Mac.',
+            'In the sample briefing, a code review tops the list because a teammate needs approval by 10 a.m. to ship a fix. You can read the email alongside the briefing or open the pull request on GitHub. The Mac menu bar lets you refresh the briefing anytime.',
+        ],
+        links: [['View full sample briefing', '/images/projects/dev-detective-sample.png']],
+        gallery: [
+            [
+                'dev-detective-1.png',
+                1440,
+                1292,
+                'Dev Detective briefing with a checkout review due by 10 a.m. and a failed mobile build',
+                'Sample briefing showing which requests need attention first and why.',
+            ],
+            [
+                'dev-detective-2.png',
+                1240,
+                752,
+                'Email asking for approval of the checkout fix before 10 a.m.',
+                'The email behind the first priority, shown with sample data.',
+            ],
+            [
+                'dev-detective-3.png',
+                620,
+                376,
+                'Dev Detective menu with Run debrief now selected',
+                'The hackathon demo shows how to start a new briefing from the Mac menu bar.',
+            ],
+        ],
+    },
+    {
         slug: 'carriernest',
         name: 'CarrierNest',
         description: 'Dispatch, delivery tracking, and billing for small trucking companies.',

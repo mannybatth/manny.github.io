@@ -31,6 +31,7 @@ export function Icon({ name, size = 18 }: { name: keyof typeof shapes; size?: nu
 }
 
 export function ResourceIcon({ href }: { href: string }) {
+    if (href.startsWith('/images/')) return <Icon name="article" />;
     if (href.startsWith('/')) return <Icon name="grid" />;
     const host = new URL(href).hostname;
     if (host === 'github.com') return <Icon name="code" />;

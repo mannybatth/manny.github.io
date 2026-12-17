@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { REPO_PREFIX } from '../../constants';
 import { projects } from '../projects';
 import { Icon, ResourceIcon } from './icons';
 import Gallery from './gallery';
@@ -64,14 +65,18 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                     <ul aria-label="Project links" className={styles.resources}>
                         {project.links.map(([label, href]) => (
                             <li key={href}>
-                                {href.startsWith('/') ? (
+                                {href.startsWith('/projects/') ? (
                                     <Link href={href}>
                                         <ResourceIcon href={href} />
                                         <span>{label}</span>
                                         <Icon name="next" size={16} />
                                     </Link>
                                 ) : (
-                                    <a href={href} target="_blank" rel="noreferrer">
+                                    <a
+                                        href={href.startsWith('/') ? REPO_PREFIX + href : href}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                    >
                                         <ResourceIcon href={href} />
                                         <span>{label}</span>
                                         <Icon name="external" size={16} />
