@@ -16,7 +16,8 @@ export const projects: Project[] = [
         description: 'A dashboard for teachers to monitor student screens and manage classroom devices.',
         story: [
             'I led the team that built LanSchool Air’s teacher portal at Lenovo. K–12 teachers use it to see student screens and manage classroom devices from one place.',
-            'I co-developed On-Task Monitoring, which alerts teachers when a student’s activity appears unrelated to the lesson. I also added an AI feature that helps teachers turn broad lesson goals into clear learning objectives.',
+            'I co-developed On-Task Monitoring (OTM), which alerts teachers when a student’s activity appears unrelated to the lesson. I used Amazon SageMaker to train the custom embedding model that powers OTM.',
+            'I also integrated a large language model to help teachers turn broad lesson goals into clear learning objectives.',
             'I managed integrations with Google Classroom, Clever, ClassLink, and Azure Active Directory so schools could keep using their existing class rosters and sign-in systems.',
         ],
         links: [

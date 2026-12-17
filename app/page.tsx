@@ -39,8 +39,8 @@ export default function AboutMeHome() {
                         <strong>Cloud and data</strong> · AWS, Google Cloud, Firebase, PostgreSQL, MongoDB
                     </li>
                     <li>
-                        <strong>AI and tools</strong> · Machine learning, LLM integration, OpenAI, Vertex AI, Model
-                        Context Protocol (MCP), Cursor, Claude Code, Codex
+                        <strong>AI and tools</strong> · Machine learning, Amazon SageMaker, embedding models, LLM
+                        integration, OpenAI, Vertex AI, Model Context Protocol (MCP), Cursor, Claude Code, Codex
                     </li>
                 </ul>
                 <br />
