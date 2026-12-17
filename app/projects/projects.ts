@@ -74,6 +74,13 @@ export const projects: Project[] = [
                 'Dev Detective menu with Run debrief now selected',
                 'The hackathon demo shows how to start a new briefing from the Mac menu bar.',
             ],
+            [
+                'dev-detective-4.png',
+                440,
+                82,
+                'Dev Detective notification on macOS reading “Your developer debrief is ready”',
+                'Clicking the macOS notification opens the briefing. The alert itself shows no email or GitHub details.',
+            ],
         ],
     },
     {

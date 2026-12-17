@@ -45,6 +45,7 @@ export default function Gallery({ name, images }: { name: string; images: NonNul
                     height={h}
                     alt={description ?? `${name} image ${i + 1}`}
                     priority={first}
+                    style={!first && w > 3 * h ? { objectPosition: 'left center' } : undefined}
                 />
             </a>
         );
