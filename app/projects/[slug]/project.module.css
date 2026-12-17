@@ -4,7 +4,6 @@
     --muted: #62666d;
     --line: #d9dce0;
     --hover: #eaecef;
-    --paper: #fff;
     padding: 0 1.25rem 3rem;
     color: var(--ink);
 }
@@ -15,7 +14,6 @@
         --muted: #adb0b6;
         --line: #37393d;
         --hover: #212327;
-        --paper: #111214;
     }
 }
 
@@ -123,18 +121,10 @@
     font-weight: 530;
     border-bottom: 1px solid var(--line);
 }
-.resources li:first-child a {
-    border: 0;
-    border-radius: 0.625rem;
-    background: var(--ink);
-    color: var(--paper);
-    margin-bottom: 0.375rem;
-}
-.resources li:first-child a:hover {
-    opacity: 0.83;
-}
-.resources li:not(:first-child) a:hover {
-    background: var(--hover);
+@media (hover: hover) {
+    .resources a:hover {
+        background: var(--hover);
+    }
 }
 .content {
     min-width: 0;
