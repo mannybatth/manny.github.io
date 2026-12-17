@@ -3,32 +3,46 @@ import { REPO_PREFIX } from './constants';
 
 export default function AboutMeHome() {
     return (
-        <div className="flex flex-col px-4 space-y-8 sm:space-x-8 sm:flex-row pb-10">
-            <div className="flex-none flex justify-center">
+        <article className="px-5 pb-10 text-pretty [&_a]:text-blue-700 dark:[&_a]:text-blue-400">
+            <header className="flex flex-col items-center gap-4 text-center sm:flex-row sm:gap-6 sm:text-left">
+                <Image
+                    src={`${REPO_PREFIX}/images/pic.png`}
+                    width={120}
+                    height={120}
+                    className="size-24 sm:size-[120px]"
+                    alt="Manny Singh"
+                    priority
+                />
                 <div>
-                    <Image src={`${REPO_PREFIX}/images/pic.png`} width={145} height={145} alt="Manny" />
+                    <h1 className="text-[clamp(1.5rem,7.4vw,2.25rem)] font-semibold tracking-tight">
+                        Manpreet “Manny” Singh
+                    </h1>
+                    <p className="mt-1 text-base text-zinc-600 sm:text-xl dark:text-zinc-300">
+                        Senior Full-Stack Software Engineer
+                    </p>
                 </div>
+            </header>
+            <div className="mt-7 space-y-4 text-[1.0625rem] leading-7 text-zinc-800 dark:text-zinc-200">
+                <p>
+                    My hobbies have a way of turning into software projects. At our weekly pickup volleyball games, I
+                    went from asking “Who’s up next?” to building{' '}
+                    <a href={`${REPO_PREFIX}/projects/joinvb`} aria-label="The app our group uses, JoinVB">
+                        the app our group uses
+                    </a>{' '}
+                    to find out.
+                </p>
+                <p>
+                    I enjoy figuring out what to build as much as writing the code. I love a good design discussion, and
+                    one of my favorite parts of leading a team is helping other engineers bring their own ideas to life.
+                </p>
+                <p>
+                    I’m a Colts fan, a folk music lover, and a hackathon enthusiast. Swift is still my favorite
+                    programming language.
+                </p>
             </div>
-            <div className="flex-1">
-                <h1>Manpreet “Manny” Singh</h1>
-                <h3>Full Stack Software Engineer</h3>
-
-                <div className="mt-5 space-y-4 leading-6">
-                    <p>
-                        Self-proclaimed hacker junkie. Hackathon enthusiast. Creative engineer with a focus on design.
-                        Colts fan. Lover of folk music. Favorite language is Swift. Apple & Tesla fanboy.
-                    </p>
-
-                    <p>
-                        I love bringing ideas to life. I have a passion for creating any kind of software, large or
-                        small, that helps improve people’s lives. Always hungry to learn about new technology and better
-                        ways to do things. In today’s world, technology is the center of success and progress.
-                        Technology done right can be powerful for an individual or business.
-                    </p>
-                </div>
-                <br />
-                <h2>Skills</h2>
-                <ul className="mt-2 space-y-1">
+            <section className="mt-8 border-t border-zinc-300 pt-6 dark:border-zinc-800">
+                <h2 className="font-semibold tracking-tight">Skills</h2>
+                <ul className="mt-3 space-y-2">
                     <li>
                         <strong>Web and mobile</strong> · Angular, React, Next.js, Node.js, iOS, Android
                     </li>
@@ -43,10 +57,11 @@ export default function AboutMeHome() {
                         integration, OpenAI, Vertex AI, Model Context Protocol (MCP), Cursor, Claude Code, Codex
                     </li>
                 </ul>
-                <br />
-                <h2>Past Hackathons</h2>
+            </section>
+            <section className="mt-8 border-t border-zinc-300 pt-6 dark:border-zinc-800">
+                <h2 className="font-semibold tracking-tight">Past Hackathons</h2>
 
-                <ul className="mt-2 space-y-2 list-disc list-inside sm:list-outside">
+                <ul className="mt-3 list-disc space-y-3 pl-5 marker:text-zinc-500">
                     <li>
                         Grand prize at the{' '}
                         <a
@@ -80,7 +95,7 @@ export default function AboutMeHome() {
                         helped diners find nearby food trucks in Indianapolis.
                     </li>
                 </ul>
-            </div>
-        </div>
+            </section>
+        </article>
     );
 }
