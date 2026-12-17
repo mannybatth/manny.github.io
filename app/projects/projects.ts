@@ -55,17 +55,17 @@ export const projects: Project[] = [
         gallery: [
             [
                 'dev-detective-1.png',
-                1440,
-                1292,
-                'Dev Detective briefing with a checkout review due by 10 a.m. and a failed mobile build',
-                'Sample briefing showing which requests need attention first and why.',
+                860,
+                756,
+                'Dev Detective on macOS showing a code review due by 10 a.m. and a failed mobile build',
+                'A sample morning briefing in Dev Detective for macOS.',
             ],
             [
                 'dev-detective-2.png',
-                1240,
-                752,
-                'Email asking for approval of the checkout fix before 10 a.m.',
-                'The email behind the first priority, shown with sample data.',
+                1040,
+                756,
+                'An email preview open over the Dev Detective briefing on a Mac',
+                'The original review request opens in a separate window, keeping the briefing in view. Sample data.',
             ],
             [
                 'dev-detective-3.png',
