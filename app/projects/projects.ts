@@ -47,7 +47,7 @@ export const projects: Project[] = [
         role: 'Developer · Hackathon project',
         years: '2026',
         story: [
-            'Three teammates and I built Dev Detective to help developers see who’s waiting on them and decide what to tackle first each morning.',
+            'As part of Lenovo’s company-wide hackathon, we built Dev Detective to help developers see who’s waiting on them and decide what to tackle first each morning.',
             'When you first unlock your Mac for the day, Dev Detective reviews the past 48 hours of Apple Mail and GitHub activity. It ranks urgent requests, pending code reviews, and failed builds, then explains why each one matters. By default, the AI runs on your Mac.',
             'In the sample briefing, a code review tops the list because a teammate needs approval by 10 a.m. to ship a fix. You can read the email alongside the briefing or open the pull request on GitHub. The Mac menu bar lets you refresh the briefing anytime.',
         ],
