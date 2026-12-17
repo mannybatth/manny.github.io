@@ -15,17 +15,14 @@ export default function AboutMeHome() {
 
                 <div className="mt-5 space-y-4 leading-6">
                     <p>
-                        I’ve been building web and mobile products since 2011. At Lenovo, I led the team that built{' '}
-                        <a href={`${REPO_PREFIX}/projects/lanschool`}>LanSchool Air’s teacher portal</a>. I also built{' '}
-                        <a href={`${REPO_PREFIX}/projects/carriernest`}>CarrierNest</a> to help small trucking companies
-                        manage deliveries from dispatch through payment.
+                        I’m Manny, a Colts fan, a folk music lover, and a self-proclaimed Apple and Tesla fanboy. I play
+                        pickup volleyball every week, and I’m always up for a hackathon.
                     </p>
                     <p>
-                        For our weekly pickup volleyball games, I built{' '}
-                        <a href={`${REPO_PREFIX}/projects/joinvb`}>JoinVB</a> so players can see when they’re up and
-                        organizers can manage up to six courts.
+                        What I love about hackathons is how quickly an idea turns into something people can try. I enjoy
+                        the design side as much as the coding, especially figuring out how to make something feel simple
+                        to use. And if I get to pick the language, it’s Swift.
                     </p>
-                    <p>I love hackathons, folk music, and the Indianapolis Colts. Swift is my favorite language.</p>
                 </div>
                 <br />
                 <h2>Skills</h2>
