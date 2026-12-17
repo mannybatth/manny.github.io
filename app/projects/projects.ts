@@ -116,8 +116,8 @@ export const projects: Project[] = [
         role: 'Developer · Node.js, Python, WebSockets and SQLite',
         years: '2026',
         story: [
-            'I built these tools to test trading strategies and manage orders without leaving TradingView Desktop. I can see signals on the chart as they happen and choose which ones trigger audio alerts.',
-            'I use my AutoTrade panel to run four gold strategies in simulation against live prices. Two can also send Gold and Micro Gold futures orders through Tradovate. If an order fills only partially, the software adjusts the exit order to match the number of contracts I actually hold.',
+            'I built a platform that lets me test trading strategies, replay market conditions and automate trades directly from TradingView Desktop.',
+            'My simulator runs four gold strategies side by side on the same live market data. I can compare when each would buy or sell without placing real orders. I also integrated Tradovate so two of those strategies can automatically open and close futures positions based on spot gold signals.',
             'Six minutes into each 15-minute Bitcoin interval, a model I trained in Python predicts whether the price will finish above or below where it started. My chart shows which signals passed additional checks against Binance and Coinbase data.',
             'I connected the Bitcoin tools to Polymarket US for paper trading and automated orders. To check whether a simulated trade was realistic, I built a WebSocket recorder that saves prices and order book updates as they arrive. I can replay a session second by second to see how much was available at a given price.',
         ],
