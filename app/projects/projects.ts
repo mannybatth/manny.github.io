@@ -127,10 +127,10 @@ export const projects: Project[] = [
             ['Try TradeReps', 'https://mannybatth.github.io/tradereps/'],
             ['Related project · TradingView Tools', '/projects/tradingview-tools'],
         ],
-        description: 'A trading simulator for testing different strategies against historical gold prices.',
+        description: 'A gold trading simulator that lets you practice making decisions without hindsight.',
         role: 'Developer · React and TypeScript',
         story: [
-            'I built TradeReps to practice trading gold without risking money. I plan a trade before I know what happens next, then replay the same session to see how another strategy would have worked.',
+            'It’s easy to spot a good trade when you can see the whole chart. I built TradeReps to get better at making that call in the moment. The app hides future price movements, so I have to plan each trade as if the market were live. Then I replay the session one candle at a time to see how my plan plays out.',
             'The public simulator includes over 179,000 minutes of historical gold prices. It tracks progress from first attempts so a familiar chart doesn’t give me an advantage.',
             'A winning trade can hide a bad decision. I built an AI coach for the local version of TradeReps to help me see what I did well and where I took risks. It reviews my entry, stop-loss, and profit targets against the chart as it looked when I made the plan.',
             'The coach marks key moments on the chart and gives me one thing to practice next. In one review, it asked me to mark where gold had recently bounced and check whether my plan depended on the price falling past that point.',
