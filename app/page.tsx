@@ -15,13 +15,15 @@ export default function AboutMeHome() {
 
                 <div className="mt-5 space-y-4 leading-6">
                     <p>
-                        I’m Manny, a Colts fan, a folk music lover, and a self-proclaimed Apple and Tesla fanboy. I play
-                        pickup volleyball every week, and I’m always up for a hackathon.
+                        Self-proclaimed hacker junkie. Hackathon enthusiast. Creative engineer with a focus on design.
+                        Colts fan. Lover of folk music. Favorite language is Swift. Apple & Tesla fanboy.
                     </p>
+
                     <p>
-                        What I love about hackathons is how quickly an idea turns into something people can try. I enjoy
-                        the design side as much as the coding, especially figuring out how to make something feel simple
-                        to use. And if I get to pick the language, it’s Swift.
+                        I love bringing ideas to life. I have a passion for creating any kind of software, large or
+                        small, that helps improve people’s lives. Always hungry to learn about new technology and better
+                        ways to do things. In today’s world, technology is the center of success and progress.
+                        Technology done right can be powerful for an individual or business.
                     </p>
                 </div>
                 <br />
@@ -35,6 +37,10 @@ export default function AboutMeHome() {
                     </li>
                     <li>
                         <strong>Cloud and data</strong> · AWS, Google Cloud, Firebase, PostgreSQL, MongoDB
+                    </li>
+                    <li>
+                        <strong>AI and tools</strong> · Machine learning, LLM integration, OpenAI, Vertex AI, Model
+                        Context Protocol (MCP), Cursor, Claude Code, Codex
                     </li>
                 </ul>
                 <br />
