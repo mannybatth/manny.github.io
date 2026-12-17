@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { REPO_PREFIX } from '../../constants';
 import { projects } from '../projects';
@@ -28,24 +27,28 @@ function ProjectNavigation({ index }: { index: number }) {
     const next = projects[(index + 1) % count];
     return (
         <nav aria-label="Project navigation" className={styles.navigation}>
-            <Link href="/projects" className={styles.all}>
+            <a href={`${REPO_PREFIX}/projects`} className={styles.all}>
                 <Icon name="grid" />
                 All projects
-            </Link>
+            </a>
             <div className={styles.stepper}>
-                <Link
-                    href={`/projects/${previous.slug}`}
+                <a
+                    href={`${REPO_PREFIX}/projects/${previous.slug}`}
                     title={previous.name}
                     aria-label={`Previous project, ${previous.name}`}
                 >
                     <Icon name="previous" />
-                </Link>
+                </a>
                 <span aria-label={`Project ${index + 1} of ${count}`}>
                     {String(index + 1).padStart(2, '0')} <span>/</span> {count}
                 </span>
-                <Link href={`/projects/${next.slug}`} title={next.name} aria-label={`Next project, ${next.name}`}>
+                <a
+                    href={`${REPO_PREFIX}/projects/${next.slug}`}
+                    title={next.name}
+                    aria-label={`Next project, ${next.name}`}
+                >
                     <Icon name="next" />
-                </Link>
+                </a>
             </div>
         </nav>
     );
@@ -66,11 +69,11 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                         {project.links.map(([label, href]) => (
                             <li key={href}>
                                 {href.startsWith('/projects/') ? (
-                                    <Link href={href}>
+                                    <a href={REPO_PREFIX + href}>
                                         <ResourceIcon href={href} />
                                         <span>{label}</span>
                                         <Icon name="next" size={16} />
-                                    </Link>
+                                    </a>
                                 ) : (
                                     <a
                                         href={href.startsWith('/') ? REPO_PREFIX + href : href}

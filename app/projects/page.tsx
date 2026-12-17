@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import Link from 'next/link';
 import { REPO_PREFIX } from '../constants';
 import { projects } from './projects';
 
@@ -12,8 +11,8 @@ export default function Projects() {
             <ul id="project-grid" className="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
                 {projects.map(({ slug, name, description }, index) => (
                     <li key={slug}>
-                        <Link
-                            href={`/projects/${slug}`}
+                        <a
+                            href={`${REPO_PREFIX}/projects/${slug}`}
                             className="group block h-full rounded-lg text-inherit outline-offset-4 hover:no-underline"
                         >
                             <Image
@@ -28,7 +27,7 @@ export default function Projects() {
                             <p className="mt-1 text-sm leading-5 text-neutral-600 dark:text-neutral-300">
                                 {description}
                             </p>
-                        </Link>
+                        </a>
                     </li>
                 ))}
             </ul>
