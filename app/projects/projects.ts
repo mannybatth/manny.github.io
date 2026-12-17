@@ -130,10 +130,10 @@ export const projects: Project[] = [
         description: 'A gold trading simulator that lets you practice making decisions without hindsight.',
         role: 'Developer · React and TypeScript',
         story: [
-            'It’s easy to spot a good trade when you can see the whole chart. I built TradeReps to get better at making that call in the moment. The app hides future price movements, so I have to plan each trade as if the market were live. Then I replay the session one candle at a time to see how my plan plays out.',
-            'The public simulator includes over 179,000 minutes of historical gold prices. It tracks progress from first attempts so a familiar chart doesn’t give me an advantage.',
-            'A winning trade can hide a bad decision. I built an AI coach for the local version of TradeReps to help me see what I did well and where I took risks. It reviews my entry, stop-loss, and profit targets against the chart as it looked when I made the plan.',
-            'The coach marks key moments on the chart and gives me one thing to practice next. In one review, it asked me to mark where gold had recently bounced and check whether my plan depended on the price falling past that point.',
+            'It’s easy to spot a good trade when you can see the whole chart. I built TradeReps to get better at making that decision in the moment.',
+            'The simulator draws on over 179,000 minutes of historical gold prices. It hides future price movements so I have to plan each trade as if the market were live. I decide when to enter, how much to risk, and where to take profits. Then I replay the session one candle at a time to see how my plan plays out.',
+            'To track my progress, I can compare my last 20 trades with the 20 before them. If I repeat an exercise, only my original result counts toward that comparison.',
+            'A winning trade can hide a bad decision. That’s why I built an AI coach for the local version of TradeReps. After each replay, I can ask it to review my decisions using the chart as it looked when I planned the trade. It marks key price levels, explains what I did well and what I may have missed, and gives me one thing to practice next.',
         ],
         gallery: [
             ['tradereps-1.png', 1440, 990, 'Practice plan with entry, stop and two targets marked on the chart'],
@@ -143,7 +143,7 @@ export const projects: Project[] = [
                 1440,
                 930,
                 'AI review of entry timing, stop placement, and profit targets, followed by a practice exercise',
-                'The coach explains why waiting to enter made sense, then flags a risk. The one-minute drop went against a rise on the 15-minute chart.',
+                'The coach spotted a price where gold had bounced earlier. It asked me to mark that price on the chart and compare it with my planned exits.',
             ],
         ],
     },
