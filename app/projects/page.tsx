@@ -6,8 +6,8 @@ export const metadata = { title: 'Projects · Manny Singh' };
 
 export default function Projects() {
     return (
-        <div className="px-5 pb-12">
-            <h1 className="mb-7 font-semibold tracking-tight">Projects</h1>
+        <div>
+            <h1 className="mb-7">Projects</h1>
             <ul id="project-grid" className="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
                 {projects.map(({ slug, name, description }, index) => (
                     <li key={slug}>
@@ -19,12 +19,12 @@ export default function Projects() {
                                 src={`${REPO_PREFIX}/images/projects/${slug}.svg`}
                                 width={688}
                                 height={320}
-                                className="w-full rounded-lg"
+                                className="w-full rounded-xl"
                                 alt=""
                                 priority={index < 3}
                             />
-                            <h2 className="mt-3 text-xl font-semibold tracking-tight group-hover:underline">{name}</h2>
-                            <p className="mt-1 text-sm leading-5 text-neutral-600 dark:text-neutral-300">
+                            <h2 className="mt-3 text-xl leading-tight group-hover:underline">{name}</h2>
+                            <p className="mt-1.5 text-pretty text-[0.9375rem] leading-[1.5] text-[color:var(--muted)]">
                                 {description}
                             </p>
                         </a>

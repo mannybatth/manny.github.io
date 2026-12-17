@@ -1,33 +1,23 @@
-'use client'; // Error components must be Client Components
+'use client';
 
 import { useEffect } from 'react';
 
 export default function Error({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
     useEffect(() => {
-        // Log the error to an error reporting service
         console.error(error);
     }, [error]);
 
     return (
-        <div className="flex pt-16 m-auto">
-            <div className="mx-auto">
-                <h1 className="inline-block border-r-2 border-gray-500  mr-5 pr-6 text-2xl font-medium leading-[49px]">
-                    404
-                </h1>
-                <div className="inline-block text-left align-middle">
-                    <h2>Something went wrong!</h2>
-                </div>
-                <div className="mt-6 text-center">
-                    <a
-                        onClick={
-                            // Attempt to recover by trying to re-render the segment
-                            () => reset()
-                        }
-                    >
-                        Try again
-                    </a>
-                </div>
-            </div>
-        </div>
+        <section className="pt-10 text-center">
+            <h1>Something went wrong</h1>
+            <p className="reading mt-4">The page couldn’t load.</p>
+            <button
+                type="button"
+                className="mt-4 py-3 font-medium text-[color:var(--link)] underline-offset-4 hover:underline"
+                onClick={reset}
+            >
+                Try again
+            </button>
+        </section>
     );
 }

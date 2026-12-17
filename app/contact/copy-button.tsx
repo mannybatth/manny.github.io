@@ -27,7 +27,7 @@ export default function CopyButton({ label, value }: { label: string; value: str
                 onClick={copy}
                 aria-label={action}
                 title={action}
-                className="grid size-11 place-items-center rounded-full text-zinc-500 outline-offset-2 hover:bg-zinc-200 hover:text-black focus-visible:outline-blue-500 dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-white"
+                className="grid size-11 place-items-center rounded-full text-zinc-500 hover:bg-zinc-200 hover:text-black dark:text-zinc-400 dark:hover:bg-zinc-800 dark:hover:text-white"
             >
                 <svg
                     aria-hidden="true"

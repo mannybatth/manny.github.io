@@ -91,7 +91,7 @@ export default function ProjectPage({ params }: ProjectPageProps) {
                 </header>
                 <div className={styles.content}>
                     {project.gallery && <Gallery key={project.slug} name={project.name} images={project.gallery} />}
-                    <div className={styles.story}>
+                    <div className="reading mt-7">
                         {project.story.map((paragraph) => (
                             <p key={paragraph}>{paragraph}</p>
                         ))}

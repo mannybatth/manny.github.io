@@ -1,20 +1,13 @@
-'use client'; // Error components must be Client Components
+import { REPO_PREFIX } from './constants';
 
-import Link from 'next/link';
 export default function NotFound() {
     return (
-        <div className="flex pt-16 m-auto">
-            <div className="mx-auto">
-                <h1 className="inline-block border-r-2 border-gray-500  mr-5 pr-6 text-2xl font-medium leading-[49px]">
-                    404
-                </h1>
-                <div className="inline-block text-left align-middle">
-                    <h2>This page could not be found.</h2>
-                </div>
-                <div className="mt-4 text-center">
-                    <Link href="/">Return Home</Link>
-                </div>
-            </div>
-        </div>
+        <section className="pt-10 text-center">
+            <h1>Page not found</h1>
+            <p className="reading mt-4">This page may have moved or the link may be incorrect.</p>
+            <a className="mt-4 inline-block py-3 font-medium" href={REPO_PREFIX + '/'}>
+                Return home
+            </a>
+        </section>
     );
 }

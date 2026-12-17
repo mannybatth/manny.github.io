@@ -31,16 +31,14 @@ const contacts = [
 
 export default function Contact() {
     return (
-        <article className="mx-auto max-w-[34rem] px-5 pb-8 pt-4 sm:pt-10">
+        <article className="mx-auto max-w-[31.5rem] pt-4 sm:pt-10">
             <header className="text-center">
-                <h1 className="font-semibold tracking-tight sm:text-4xl">
+                <h1>
                     <span className="sr-only">Contact </span>Manny Singh
                 </h1>
-                <p className="mt-1.5 text-zinc-600 sm:text-lg dark:text-zinc-400">
-                    Senior Full-Stack Software Engineer
-                </p>
+                <p className="profile-role">Senior Full-Stack Software Engineer</p>
             </header>
-            <ul className="mt-8 divide-y divide-zinc-300 border-y border-zinc-300 dark:divide-zinc-800 dark:border-zinc-800">
+            <ul className="mt-8 divide-y divide-[var(--line)] border-y border-[var(--line)]">
                 {contacts.map(({ label, value, href, icon }) => {
                     const external = href.startsWith('https:');
                     return (
@@ -49,7 +47,7 @@ export default function Contact() {
                                 href={href}
                                 target={external ? '_blank' : undefined}
                                 rel={external ? 'noopener noreferrer' : undefined}
-                                className="group flex min-w-0 flex-1 items-center gap-3 rounded py-4 text-inherit outline-offset-2 hover:no-underline focus-visible:outline-blue-500 sm:gap-5 sm:py-5"
+                                className="group flex min-w-0 flex-1 items-center gap-3 rounded py-4 text-inherit hover:no-underline sm:gap-5 sm:py-5"
                             >
                                 <svg
                                     aria-hidden="true"
@@ -65,7 +63,7 @@ export default function Contact() {
                                 </svg>
                                 <span className="min-w-0 flex-1">
                                     <span className="block font-semibold">{label}</span>
-                                    <span className="block text-sm text-zinc-600 [overflow-wrap:anywhere] group-hover:text-blue-700 sm:text-base dark:text-zinc-400 dark:group-hover:text-blue-400">
+                                    <span className="block text-sm text-[color:var(--muted)] [overflow-wrap:anywhere] group-hover:text-[color:var(--link)] sm:text-base">
                                         {value}
                                     </span>
                                 </span>

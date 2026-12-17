@@ -3,7 +3,7 @@ import { REPO_PREFIX } from './constants';
 
 export default function AboutMeHome() {
     return (
-        <article className="px-5 pb-10 text-pretty [&_a]:text-blue-700 dark:[&_a]:text-blue-400">
+        <article className="text-pretty">
             <header className="flex flex-col items-center gap-4 text-center sm:flex-row sm:gap-6 sm:text-left">
                 <Image
                     src={`${REPO_PREFIX}/images/pic.png`}
@@ -14,15 +14,11 @@ export default function AboutMeHome() {
                     priority
                 />
                 <div>
-                    <h1 className="text-[clamp(1.5rem,7.4vw,2.25rem)] font-semibold tracking-tight">
-                        Manpreet “Manny” Singh
-                    </h1>
-                    <p className="mt-1 text-base text-zinc-600 sm:text-xl dark:text-zinc-300">
-                        Senior Full-Stack Software Engineer
-                    </p>
+                    <h1>Manpreet “Manny” Singh</h1>
+                    <p className="profile-role">Senior Full-Stack Software Engineer</p>
                 </div>
             </header>
-            <div className="mt-7 space-y-4 text-[1.0625rem] leading-7 text-zinc-800 dark:text-zinc-200">
+            <div className="reading mt-7">
                 <p>
                     I’m a creative, product-minded engineer who enjoys shaping an idea as much as building it. I like to
                     understand how people work, where they get stuck, and what a better experience would look like for
@@ -38,9 +34,9 @@ export default function AboutMeHome() {
                     games inspired <a href={`${REPO_PREFIX}/projects/joinvb`}>JoinVB</a>.
                 </p>
             </div>
-            <section className="mt-8 border-t border-zinc-300 pt-6 dark:border-zinc-800">
-                <h2 className="font-semibold tracking-tight">Skills</h2>
-                <ul className="mt-3 space-y-2">
+            <section className="mt-8 border-t border-[var(--line)] pt-6">
+                <h2>Skills</h2>
+                <ul className="mt-3 space-y-2 [&_strong]:font-semibold">
                     <li>
                         <strong>Web and mobile</strong> · Angular, React, Next.js, Node.js, iOS, Android
                     </li>
@@ -56,8 +52,8 @@ export default function AboutMeHome() {
                     </li>
                 </ul>
             </section>
-            <section className="mt-8 border-t border-zinc-300 pt-6 dark:border-zinc-800">
-                <h2 className="font-semibold tracking-tight">Past Hackathons</h2>
+            <section className="mt-8 border-t border-[var(--line)] pt-6">
+                <h2>Past Hackathons</h2>
 
                 <ul className="mt-3 list-disc space-y-3 pl-5 marker:text-zinc-500">
                     <li>

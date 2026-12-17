@@ -3,51 +3,35 @@
 import { REPO_PREFIX } from './constants';
 import { usePathname } from 'next/navigation';
 
+const items = [
+    { label: 'About Me', path: '/' },
+    { label: 'Work', path: '/projects' },
+    { label: 'Resume', path: '/files/resume.pdf', newTab: true },
+    { label: 'Contact', path: '/contact' },
+];
+
 export default function Navigation() {
     const pathname = usePathname();
 
-    const isActive = (path: string, allowChild = false) => (allowChild ? pathname.includes(path) : pathname === path);
-
     return (
-        <nav className="absolute top-0 w-full pt-5 h-21 text-xs sm:text-base">
-            <ul className="flex flex-row items-center justify-center p-0 list-none space-x-4 min-[360px]:space-x-7 whitespace-nowrap uppercase tracking-widest">
-                <li>
-                    <a
-                        className={`inline-block leading-[50px] hover:no-underline ${isActive('/') ? 'active' : ''}`}
-                        href={`${REPO_PREFIX}/`}
-                    >
-                        ABOUT ME <span className="block h-0.5 bg-gray-800 line css3Animate"></span>
-                    </a>
-                </li>
-                <li>
-                    <a
-                        className={`inline-block leading-[50px] hover:no-underline ${
-                            isActive('/projects', true) ? 'active' : ''
-                        }`}
-                        href={`${REPO_PREFIX}/projects`}
-                    >
-                        WORK <span className="block h-0.5 bg-gray-800 line css3Animate"></span>
-                    </a>
-                </li>
-                <li>
-                    <a
-                        className={`inline-block leading-[50px] hover:no-underline`}
-                        href={`${REPO_PREFIX}/files/resume.pdf`}
-                        target="_blank"
-                    >
-                        RESUME <span className="block h-0.5 bg-gray-800 line css3Animate"></span>
-                    </a>
-                </li>
-                <li>
-                    <a
-                        className={`inline-block leading-[50px] hover:no-underline ${
-                            isActive('/contact') ? 'active' : ''
-                        }`}
-                        href={`${REPO_PREFIX}/contact`}
-                    >
-                        CONTACT <span className="block h-0.5 bg-gray-800 line css3Animate"></span>
-                    </a>
-                </li>
+        <nav aria-label="Main" className="site-nav pt-5">
+            <ul className="flex flex-wrap justify-center gap-x-4 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.09em] min-[360px]:gap-x-7 sm:gap-x-9 sm:text-sm">
+                {items.map(({ label, path, newTab }) => {
+                    const current =
+                        pathname === path ? 'page' : pathname.startsWith(path + '/') ? 'location' : undefined;
+                    return (
+                        <li key={path}>
+                            <a
+                                href={REPO_PREFIX + path}
+                                aria-current={current}
+                                target={newTab ? '_blank' : undefined}
+                                rel={newTab ? 'noopener' : undefined}
+                            >
+                                {label}
+                            </a>
+                        </li>
+                    );
+                })}
             </ul>
         </nav>
     );

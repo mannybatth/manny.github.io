@@ -1,29 +1,6 @@
-.project {
-    --ink: #17181a;
-    --body: #393c40;
-    --muted: #62666d;
-    --line: #d9dce0;
-    --hover: #eaecef;
-    padding: 0 1.25rem 3rem;
-    color: var(--ink);
-}
-@media (prefers-color-scheme: dark) {
-    .project {
-        --ink: #f4f4f5;
-        --body: #d7d9dc;
-        --muted: #adb0b6;
-        --line: #37393d;
-        --hover: #212327;
-    }
-}
-
 .project a {
     color: inherit;
     text-decoration: none;
-}
-.project :is(a, button):focus-visible {
-    outline: 3px solid #438af4;
-    outline-offset: 3px;
 }
 .navigation,
 .stepper,
@@ -38,16 +15,18 @@
 }
 .navigation {
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
     border-bottom: 1px solid var(--line);
     padding-bottom: 1rem;
-    margin-bottom: clamp(1.75rem, 4vw, 3rem);
+    margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
 }
 .all,
 .open {
     min-height: 44px;
     gap: 0.6rem;
     font-size: 0.875rem;
-    font-weight: 550;
+    font-weight: 600;
 }
 .all:hover,
 .open:hover {
@@ -55,10 +34,10 @@
     text-underline-offset: 4px;
 }
 .stepper {
-    font-size: 0.8125rem;
+    font-size: 0.875rem;
     font-variant-numeric: tabular-nums;
     gap: 1rem;
-    font-weight: 550;
+    font-weight: 600;
 }
 .stepper span span {
     color: var(--muted);
@@ -69,8 +48,8 @@
 .toolbar :is(a, button) {
     display: grid;
     place-items: center;
-    width: 42px;
-    height: 42px;
+    width: 2.75rem;
+    height: 2.75rem;
     border: 1px solid var(--line);
     border-radius: 50%;
 }
@@ -86,19 +65,15 @@
     container-type: inline-size;
 }
 .summary h1 {
-    font-size: clamp(1.75rem, 10.7cqi, 3rem);
-    line-height: 1.08;
-    font-weight: 660;
-    letter-spacing: -0.05em;
-    overflow-wrap: anywhere;
-    text-wrap: balance;
+    /* Keep long names such as CourseNetworking intact in the two-column view. */
+    font-size: clamp(1.5rem, 10.7cqi, var(--title-size));
 }
 .description {
-    margin-top: 1rem;
-    font-size: 1.1875rem;
-    line-height: 1.45;
-    letter-spacing: -0.018em;
+    margin-top: 0.75rem;
+    font-size: var(--subtitle-size);
+    line-height: 1.5;
     color: var(--body);
+    text-wrap: pretty;
 }
 .byline {
     margin-top: 0.875rem;
@@ -112,13 +87,14 @@
 }
 .resources a {
     display: grid;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    overflow-wrap: anywhere;
     align-items: center;
     gap: 0.75rem;
-    padding: 0.875rem 1rem;
+    padding: 0.875rem 0.5rem;
     min-height: 50px;
     font-size: 0.9375rem;
-    font-weight: 530;
+    font-weight: 500;
     border-bottom: 1px solid var(--line);
 }
 @media (hover: hover) {
@@ -135,7 +111,7 @@
 }
 .cover {
     width: 100%;
-    border-radius: 0.875rem;
+    border-radius: 0.75rem;
     overflow: hidden;
     background: var(--hover);
     cursor: zoom-in;
@@ -171,7 +147,7 @@
 .previews {
     gap: 0.5rem;
     min-width: 0;
-    flex: 1;
+    flex: 1 0 6rem;
 }
 .previews a {
     display: block;
@@ -206,20 +182,9 @@
     margin-left: auto;
     flex: none;
 }
-.story {
-    margin-top: 1.75rem;
-    color: var(--body);
-    line-height: 1.75;
-    font-size: 1.0625rem;
-    text-wrap: pretty;
-}
-.story p + p {
-    margin-top: 1.1em;
-}
-
 @media (min-width: 800px) {
     .columns {
-        grid-template-columns: 37% 1fr;
+        grid-template-columns: 37% minmax(0, 1fr);
         gap: 6%;
     }
 }
@@ -231,18 +196,11 @@
 }
 @media (max-width: 799px) {
     .project {
-        max-width: 40rem;
+        max-width: 42.5rem;
         margin: auto;
     }
     .resources {
         margin-top: 1.25rem;
-    }
-    .story {
-        font-size: 1rem;
-    }
-    .description {
-        font-size: 1.0625rem;
-        margin-top: 0.75rem;
     }
 }
 @media (max-width: 540px) {
@@ -258,13 +216,6 @@
     }
 }
 @media (max-width: 370px) {
-    .stepper a {
-        width: 36px;
-        height: 36px;
-    }
-    .project {
-        padding-inline: 1rem;
-    }
     .previews a:nth-child(n + 3) {
         display: none;
     }
@@ -284,6 +235,7 @@
     color: white;
     background: #10141af5;
     color-scheme: dark;
+    --focus: #80b7ff;
 }
 .viewer::backdrop {
     background: #10141a;
@@ -296,9 +248,10 @@
     gap: 0.75rem;
 }
 .toolbar span {
+    overflow-wrap: anywhere;
     margin-right: auto;
     font-size: 0.9375rem;
-    font-weight: 550;
+    font-weight: 600;
 }
 .toolbar :is(a, button),
 .controls button {
