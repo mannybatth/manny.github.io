@@ -24,20 +24,18 @@ export default function AboutMeHome() {
             </header>
             <div className="mt-7 space-y-4 text-[1.0625rem] leading-7 text-zinc-800 dark:text-zinc-200">
                 <p>
-                    My hobbies have a way of turning into software projects. At our weekly pickup volleyball games, I
-                    went from asking “Who’s up next?” to building{' '}
-                    <a href={`${REPO_PREFIX}/projects/joinvb`} aria-label="The app our group uses, JoinVB">
-                        the app our group uses
-                    </a>{' '}
-                    to find out.
+                    I’m a creative, product-minded engineer who enjoys shaping an idea as much as building it. I like to
+                    understand how people work, where they get stuck, and what a better experience would look like for
+                    them.
                 </p>
                 <p>
-                    I enjoy figuring out what to build as much as writing the code. I love a good design discussion, and
-                    one of my favorite parts of leading a team is helping other engineers bring their own ideas to life.
+                    When I lead a team, I stay involved in the design and the code. I especially enjoy working through
+                    technical decisions with other engineers and mentoring teammates as they take on new
+                    responsibilities.
                 </p>
                 <p>
-                    I’m a Colts fan, a folk music lover, and a hackathon enthusiast. Swift is still my favorite
-                    programming language.
+                    Outside of work, I follow the Colts, listen to folk music, and play pickup volleyball. Our weekly
+                    games inspired <a href={`${REPO_PREFIX}/projects/joinvb`}>JoinVB</a>.
                 </p>
             </div>
             <section className="mt-8 border-t border-zinc-300 pt-6 dark:border-zinc-800">
