@@ -1,5 +1,3 @@
-import Image from 'next/image';
-import { REPO_PREFIX } from '../constants';
 import CopyButton from './copy-button';
 
 export const metadata = { title: 'Contact · Manny Singh' };
@@ -35,15 +33,7 @@ export default function Contact() {
     return (
         <article className="mx-auto max-w-[34rem] px-5 pb-8 pt-4 sm:pt-10">
             <header className="text-center">
-                <Image
-                    src={`${REPO_PREFIX}/images/pic.png`}
-                    width={96}
-                    height={96}
-                    className="mx-auto size-20 sm:size-24"
-                    alt=""
-                    priority
-                />
-                <h1 className="mt-4 font-semibold tracking-tight sm:text-4xl">
+                <h1 className="font-semibold tracking-tight sm:text-4xl">
                     <span className="sr-only">Contact </span>Manny Singh
                 </h1>
                 <p className="mt-1.5 text-zinc-600 sm:text-lg dark:text-zinc-400">
