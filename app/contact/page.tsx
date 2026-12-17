@@ -17,9 +17,6 @@ export default function Contact() {
                 <a href="https://github.com/mannybatth" target="_blank">
                     <Image src={`images/github-icon.png`} alt="Github" width={40} height={40} />
                 </a>
-                <a href="https://wellfound.com/u/likebeats" target="_blank">
-                    <Image src={`images/angel-list-icon.png`} alt="wellfound" width={40} height={40} />
-                </a>
             </div>
         </div>
     );
