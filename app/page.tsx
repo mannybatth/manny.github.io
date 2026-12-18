@@ -1,6 +1,16 @@
 import Image from 'next/image';
 import { REPO_PREFIX } from './constants';
 
+const skills = [
+    ['Languages', 'TypeScript, JavaScript, Python, Go, Rust, SQL, Swift'],
+    ['Web and mobile', 'React, Angular, Next.js, Tailwind CSS, Node.js, Express, WebSockets, Flutter, iOS, Android'],
+    ['Machine learning', 'PyTorch, Hugging Face Transformers and Datasets, Amazon SageMaker, NLP'],
+    ['Applied AI', 'Embeddings, model fine-tuning, LLM integration, RAG, LangChain, Jev (System One)'],
+    ['AI tools', 'MCP server development, Claude Code, Cursor, Codex'],
+    ['Databases', 'PostgreSQL, MongoDB, Redis, SQLite, Firebase, vector databases'],
+    ['Cloud / DevOps', 'AWS, Google Cloud, Vercel, Docker, Podman, OrbStack, CI/CD, Datadog'],
+];
+
 export default function AboutMeHome() {
     return (
         <article className="text-pretty">
@@ -36,21 +46,14 @@ export default function AboutMeHome() {
             </div>
             <section className="mt-8 border-t border-[var(--line)] pt-6">
                 <h2>Skills</h2>
-                <ul className="mt-3 space-y-2 [&_strong]:font-semibold">
-                    <li>
-                        <strong>Web and mobile</strong> · Angular, React, Next.js, Node.js, iOS, Android
-                    </li>
-                    <li>
-                        <strong>Languages</strong> · TypeScript, JavaScript, Python, Swift, Objective-C, Java, C#, SQL
-                    </li>
-                    <li>
-                        <strong>Cloud and data</strong> · AWS, Google Cloud, Firebase, PostgreSQL, MongoDB
-                    </li>
-                    <li>
-                        <strong>AI and tools</strong> · Machine learning, Amazon SageMaker, embedding models, LLM
-                        integration, OpenAI, Vertex AI, Model Context Protocol (MCP), Cursor, Claude Code, Codex
-                    </li>
-                </ul>
+                <dl className="mt-4 space-y-4">
+                    {skills.map(([category, items]) => (
+                        <div key={category} className="grid gap-y-1 sm:grid-cols-[9rem_1fr] sm:gap-x-5">
+                            <dt className="font-semibold">{category}</dt>
+                            <dd className="text-[var(--body)]">{items}</dd>
+                        </div>
+                    ))}
+                </dl>
             </section>
             <section className="mt-8 border-t border-[var(--line)] pt-6">
                 <h2>Past Hackathons</h2>
