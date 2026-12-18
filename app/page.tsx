@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { REPO_PREFIX } from './constants';
 
 const skills = [
-    ['Languages', 'TypeScript, JavaScript, Python, Go, Rust, SQL, Swift, Dart'],
+    ['Languages', 'TypeScript, JavaScript, Python, Go, Rust, SQL, Swift, Kotlin, Dart'],
     ['Web and mobile', 'React, Angular, Next.js, Tailwind CSS, Node.js, Express, WebSockets, Flutter, iOS, Android'],
     ['Machine learning', 'PyTorch, Hugging Face Transformers and Datasets, Amazon SageMaker, NLP'],
     ['Applied AI', 'Embeddings, model fine-tuning, LLM integration, RAG, LangChain, Jev (System One)'],
